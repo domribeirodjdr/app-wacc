@@ -86,8 +86,15 @@ footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.6}
 footer a{color:var(--muted)}
 .err{color:var(--neg);font-size:13px;margin-top:6px}
 .kpi .l{text-transform:none;letter-spacing:0;font-size:13px}
-.brand{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-weight:650;font-size:15px;color:var(--muted)}
-.brand img{width:36px;height:36px;border-radius:50%;display:block}
+.brand{display:inline-flex;align-items:center;gap:14px;margin-bottom:16px;padding:10px 18px 10px 10px;border-radius:12px;background:var(--brand-bg)}
+.brand-logo{width:56px;height:56px;flex:none;border-radius:50%;background:#1F3A6E;color:#fff;display:grid;place-items:center;font-weight:800;font-size:17px;letter-spacing:.02em;font-family:"Segoe UI",system-ui,sans-serif}
+.brand-txt{display:flex;flex-direction:column;line-height:1.2}
+.brand-nome{font-size:22px;font-weight:700;color:var(--brand-ink);letter-spacing:-.01em}
+.brand-tag{font-size:15px;color:var(--muted);margin-top:2px}
+:root{--brand-bg:#EEF3FA;--brand-ink:#1F3A6E}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--brand-bg:#1a2433;--brand-ink:#cfdcf3}}
+:root[data-theme="dark"]{--brand-bg:#1a2433;--brand-ink:#cfdcf3}
+@media (max-width:500px){.brand-logo{width:46px;height:46px;font-size:14px}.brand-nome{font-size:19px}.brand-tag{font-size:13px}}
 .print-only{display:none}
 .resumo{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
 .resumo div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line);font-size:13px}
@@ -138,7 +145,10 @@ footer a{color:var(--muted)}
 <div class="wrap">
   <header>
     <div>
-      <div class="brand no-print"><img src="ddr_logo.png" alt="" width="36" height="36"><span>DDR Consultores</span></div>
+      <div class="brand no-print">
+        <div class="brand-logo" aria-hidden="true">DDR</div>
+        <div class="brand-txt"><span class="brand-nome">DDR Consultores</span><span class="brand-tag">Financial analysis &amp; Power BI</span></div>
+      </div>
       <h1>Calculadora WACC</h1>
       <p class="sub">Custo do capital próprio (CAPM) e custo médio ponderado do capital, com dados do Banco de Portugal e de Aswath Damodaran.</p>
     </div>
