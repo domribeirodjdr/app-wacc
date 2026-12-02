@@ -84,12 +84,50 @@ tr.total td{font-weight:650;border-top:2px solid var(--ink);border-bottom:none}
 footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.6}
 footer a{color:var(--muted)}
 .err{color:var(--neg);font-size:13px;margin-top:6px}
+.kpi .l{text-transform:none;letter-spacing:0;font-size:13px}
+.print-only{display:none}
+.resumo{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.resumo div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line);font-size:13px}
+.resumo span:first-child{color:var(--muted)}
+.resumo span:last-child{font-weight:600;text-align:right}
+@page{size:A4 portrait;margin:12mm 12mm 14mm}
 @media print{
-  body{background:#fff;color:#000;font-size:12px}
-  .actions,.no-print{display:none!important}
-  .grid{grid-template-columns:260px 1fr}
-  .card,.kpi{box-shadow:none;break-inside:avoid}
-  input,select{background:#fff;border-color:#bbb}
+  :root,:root[data-theme="dark"]{
+    --bg:#fff; --card:#fff; --ink:#111; --muted:#555; --line:#d5d9de;
+    --accent:#1f5fae; --accent-soft:#eaf1fb; --input:#fff; --input-line:#ccc;
+    --bar1:#1f5fae; --bar2:#4f8fd8; --bar3:#8db7e8; --bar4:#c4d9f2;
+  }
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;color:#111;font-size:11px}
+  .wrap{max-width:none;padding:0}
+  header{margin-bottom:10px}
+  h1{font-size:20px}
+  .sub{font-size:11px}
+  .actions,.no-print,#inputs{display:none!important}
+  .print-only{display:block}
+  .grid{display:block}
+  .card{box-shadow:none;border-color:var(--line);padding:10px 12px;break-inside:avoid;page-break-inside:avoid}
+  .card + .card{margin-top:10px}
+  h2{font-size:11px;margin-bottom:6px}
+  h3{font-size:11px;margin:8px 0 4px}
+  .kpis{grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+  .kpi{box-shadow:none;padding:8px 10px}
+  .kpi .v{font-size:20px}
+  table{font-size:11px}
+  th,td{padding:3px 6px}
+  .resumo div{font-size:11px;padding:2px 0}
+  .src{font-size:10px}
+  .kpis{break-inside:avoid}
+  .bar-row{grid-template-columns:150px 1fr 60px;font-size:11px}
+  .bar-track{height:12px}
+  .note{padding:6px 10px;font-size:11px;margin-top:8px}
+  .two{grid-template-columns:1fr 1fr;gap:16px}
+  .matrix td,.matrix th{padding:3px 4px;font-size:11px}
+  .spark{height:50px}
+  .hint{font-size:10px}
+  .pb{break-before:page;page-break-before:always}
+  footer{margin-top:10px;font-size:9px}
+  a{color:inherit;text-decoration:none}
 }
 </style>
 </head>
@@ -141,6 +179,10 @@ footer a{color:var(--muted)}
 
     <!-- ===================== RESULTADOS ===================== -->
     <main>
+      <section class="card print-only" style="margin-bottom:10px">
+        <h2 id="printTitulo">Pressupostos</h2>
+        <div class="resumo" id="printResumo"></div>
+      </section>
       <div class="kpis">
         <div class="kpi"><div class="l">Ke</div><div class="v" id="kKe">–</div></div>
         <div class="kpi"><div class="l">Kd após imposto</div><div class="v" id="kKd">–</div></div>
@@ -156,8 +198,8 @@ footer a{color:var(--muted)}
           <tbody id="tblKe"></tbody>
         </table>
         </div>
-        <h3>Decomposição do Ke</h3>
-        <div class="bars" id="barsKe"></div>
+        <h3 class="no-print">Decomposição do Ke</h3>
+        <div class="bars no-print" id="barsKe"></div>
         <div class="note" id="noteKe"></div>
       </section>
 
@@ -172,7 +214,7 @@ footer a{color:var(--muted)}
         <div class="note" id="noteWacc"></div>
       </section>
 
-      <section class="card">
+      <section class="card pb">
         <h2>Análise de sensibilidade</h2>
         <div class="two">
           <div>
@@ -354,6 +396,17 @@ function calcular(){
   const m = modelo(v);
   const ultimo = m.usados[0], primeiro = m.usados[m.usados.length-1];
 
+  // ---- resumo dos pressupostos (só aparece na impressão)
+  const resumo = [
+    ["Dívida (D)", eur(v.D)], ["Capital próprio (E)", eur(v.E)],
+    ["Encargos financeiros", eur(v.enc)], ["Taxa de imposto", pct(v.t,1)],
+    ["Setor", esc(m.setor.pt)], ["βu utilizado", esc(v.betaOpcao.replace("Average:","Média")) + " · " + num(m.bu,4)],
+    ["Rf: média das OT 10 anos", m.usados.length + " meses"], ["ERP (Damodaran)", mesAno(m.erpV.data_atualizacao) + " · " + pct(m.erp)],
+    ["Prémio de dimensão", pct(v.dim)], ["Prémio específico", pct(v.esp)],
+  ];
+  $("printResumo").innerHTML = resumo.map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join("");
+  $("printTitulo").textContent = "Pressupostos · " + new Date().toLocaleDateString("pt-PT");
+
   $("kKe").textContent = pct(m.ke);
   $("kKd").textContent = pct(m.kd * (1 - m.t));
   $("kBeta").textContent = num(m.bl, 2);
@@ -411,8 +464,8 @@ function calcular(){
   const linhaSens = (val, w, atual) => `<tr${atual?' style="font-weight:700;color:var(--accent)"':''}><td class="n">${pct(val)}</td><td class="n">${pct(w)}</td><td class="n">${atual?"atual":pp(w-m.wacc)}</td></tr>`;
   $("sensKe").innerHTML = passos.map(s=>{ const ke = m.ke + s/100; return linhaSens(ke, waccDe(m, ke, m.kd), s===0); }).join("");
   $("sensKd").innerHTML = passos.map(s=>{ const kd = m.kd + s/100; return kd < 0 ? "" : linhaSens(kd, waccDe(m, m.ke, kd), s===0); }).join("");
-  $("sensKeTxt").textContent = `+1 p.p. no Ke aumenta o WACC em ${num(m.wE*100,2)} p.p.`;
-  $("sensKdTxt").textContent = `+1 p.p. no Kd aumenta o WACC em ${num((1-m.t)*m.wD*100,2)} p.p.`;
+  $("sensKeTxt").textContent = `+1 p.p. no Ke aumenta o WACC em ${num(m.wE,2)} p.p.`;
+  $("sensKdTxt").textContent = `+1 p.p. no Kd aumenta o WACC em ${num((1-m.t)*m.wD,2)} p.p.`;
 
   const passosM = [-2,-1,0,1,2];
   let h = `<thead><tr><th class="row">Ke \\ Kd</th>${passosM.map(s=>`<th>${pct(Math.max(0,m.kd+s/100),1)}</th>`).join("")}</tr></thead><tbody>`;
