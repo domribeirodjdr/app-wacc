@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculadora WACC</title>
+<link rel="icon" type="image/png" href="ddr_logo.png">
 <meta name="description" content="Estimativa do custo do capital próprio (CAPM) e do WACC com dados do Banco de Portugal e de Aswath Damodaran.">
 <style>
 :root{
@@ -85,6 +86,8 @@ footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.6}
 footer a{color:var(--muted)}
 .err{color:var(--neg);font-size:13px;margin-top:6px}
 .kpi .l{text-transform:none;letter-spacing:0;font-size:13px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-weight:650;font-size:15px;color:var(--muted)}
+.brand img{width:36px;height:36px;border-radius:50%;display:block}
 .print-only{display:none}
 .resumo{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
 .resumo div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line);font-size:13px}
@@ -135,6 +138,7 @@ footer a{color:var(--muted)}
 <div class="wrap">
   <header>
     <div>
+      <div class="brand no-print"><img src="ddr_logo.png" alt="" width="36" height="36"><span>DDR Consultores</span></div>
       <h1>Calculadora WACC</h1>
       <p class="sub">Custo do capital próprio (CAPM) e custo médio ponderado do capital, com dados do Banco de Portugal e de Aswath Damodaran.</p>
     </div>
