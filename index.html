@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora WACC</title>
+<meta name="description" content="Estimativa do custo do capital próprio (CAPM) e do WACC com dados do Banco de Portugal e de Aswath Damodaran.">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1b2430; --muted:#5d6b7a; --line:#e2e6eb;
+  --accent:#1f5fae; --accent-soft:#e8f0fb; --input:#eef4fd; --input-line:#b9cfee;
+  --ok:#1d7a4a; --warn:#a15c00; --bar1:#1f5fae; --bar2:#4f8fd8; --bar3:#8db7e8; --bar4:#c4d9f2; --neg:#b3412f;
+  --shadow:0 1px 2px rgba(20,30,45,.06),0 2px 8px rgba(20,30,45,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11161c; --card:#19202a; --ink:#e7ecf2; --muted:#9aa8b8; --line:#2a3441;
+    --accent:#6ea8ff; --accent-soft:#1d2b3f; --input:#1c2836; --input-line:#36506f;
+    --ok:#5cc98d; --warn:#f0b25a; --bar1:#6ea8ff; --bar2:#4d86d6; --bar3:#3a679f; --bar4:#2c4b72; --neg:#ff8a75;
+    --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11161c; --card:#19202a; --ink:#e7ecf2; --muted:#9aa8b8; --line:#2a3441;
+  --accent:#6ea8ff; --accent-soft:#1d2b3f; --input:#1c2836; --input-line:#36506f;
+  --ok:#5cc98d; --warn:#f0b25a; --bar1:#6ea8ff; --bar2:#4d86d6; --bar3:#3a679f; --bar4:#2c4b72; --neg:#ff8a75;
+  --shadow:none;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0;font-size:14px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer}
+button:hover{border-color:var(--accent);color:var(--accent)}
+.grid{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+.card + .card{margin-top:20px}
+h2{font-size:15px;margin:0 0 12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+h3{font-size:14px;margin:16px 0 8px;color:var(--muted);font-weight:600}
+h3:first-child{margin-top:0}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+.field{position:relative}
+input,select{width:100%;font:inherit;color:var(--ink);background:var(--input);border:1px solid var(--input-line);border-radius:8px;padding:8px 10px;min-height:38px}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.suffix{position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:13px;pointer-events:none}
+.field input{padding-right:30px}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+@media (max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+.kpi .l{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.kpi .v{font-size:26px;font-weight:650;margin-top:2px}
+.kpi.main{background:var(--accent-soft);border-color:var(--input-line)}
+.kpi.main .v{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.total td{font-weight:650;border-top:2px solid var(--ink);border-bottom:none}
+.src{color:var(--muted);font-size:13px}
+.tbl-scroll{overflow-x:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:700px){.two{grid-template-columns:1fr}}
+.note{margin-top:12px;padding:10px 12px;background:var(--accent-soft);border-radius:8px;font-size:14px}
+.status{font-size:12px;display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);display:inline-block}
+.dot.ok{background:var(--ok)} .dot.warn{background:var(--warn)}
+.bars{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 64px;gap:8px;align-items:center;font-size:13px}
+@media (max-width:500px){.bar-row{grid-template-columns:110px 1fr 58px}}
+.bar-track{height:18px;position:relative}
+.bar{position:absolute;top:0;height:100%;border-radius:3px}
+.bar-row.tot .bar{background:var(--accent)!important}
+.bar-row.tot{font-weight:650}
+.matrix td,.matrix th{text-align:center;padding:6px 4px;font-size:13px}
+.matrix th.row{text-align:right}
+.matrix td.cur{background:var(--accent-soft);font-weight:700;color:var(--accent);border-radius:4px}
+.spark{width:100%;height:70px;display:block}
+footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.6}
+footer a{color:var(--muted)}
+.err{color:var(--neg);font-size:13px;margin-top:6px}
+@media print{
+  body{background:#fff;color:#000;font-size:12px}
+  .actions,.no-print{display:none!important}
+  .grid{grid-template-columns:260px 1fr}
+  .card,.kpi{box-shadow:none;break-inside:avoid}
+  input,select{background:#fff;border-color:#bbb}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Calculadora WACC</h1>
+      <p class="sub">Custo do capital próprio (CAPM) e custo médio ponderado do capital, com dados do Banco de Portugal e de Aswath Damodaran.</p>
+    </div>
+    <div class="actions">
+      <button id="btnLink" type="button" title="Copia um link que abre a app com estes valores">Copiar link com valores</button>
+      <button id="btnPrint" type="button">Imprimir / PDF</button>
+      <button id="btnReset" type="button">Repor valores</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <!-- ===================== INPUTS ===================== -->
+    <aside class="card" id="inputs">
+      <h2>Dados de entrada</h2>
+      <h3>Empresa</h3>
+      <label for="divida">Dívida (D)</label>
+      <div class="field"><input id="divida" type="number" min="0" step="1000" inputmode="decimal"><span class="suffix">€</span></div>
+      <label for="capital">Capital próprio (E)</label>
+      <div class="field"><input id="capital" type="number" min="0" step="1000" inputmode="decimal"><span class="suffix">€</span></div>
+      <label for="encargos">Encargos financeiros anuais</label>
+      <div class="field"><input id="encargos" type="number" min="0" step="100" inputmode="decimal"><span class="suffix">€</span></div>
+      <label for="imposto">Taxa de imposto (t)</label>
+      <div class="field"><input id="imposto" type="number" min="0" max="100" step="0.5" inputmode="decimal"><span class="suffix">%</span></div>
+      <label for="setor">Setor de atividade</label>
+      <select id="setor"></select>
+
+      <h3>Escolhas de mercado</h3>
+      <label for="meses">Meses de OT a 10 anos para a média (Rf)</label>
+      <div class="field"><input id="meses" type="number" min="1" max="120" step="1" inputmode="numeric"><span class="suffix">m</span></div>
+      <label for="betaOpcao">βu a utilizar</label>
+      <select id="betaOpcao"></select>
+      <label for="erpVersao">Versão do ERP (Damodaran)</label>
+      <select id="erpVersao"></select>
+
+      <h3>Ajustes do analista</h3>
+      <label for="premDim">Prémio de dimensão</label>
+      <div class="field"><input id="premDim" type="number" min="0" max="20" step="0.1" inputmode="decimal"><span class="suffix">%</span></div>
+      <label for="premEsp">Prémio específico</label>
+      <div class="field"><input id="premEsp" type="number" min="0" max="20" step="0.1" inputmode="decimal"><span class="suffix">%</span></div>
+      <div id="inputErr" class="err" role="alert"></div>
+    </aside>
+
+    <!-- ===================== RESULTADOS ===================== -->
+    <main>
+      <div class="kpis">
+        <div class="kpi"><div class="l">Ke</div><div class="v" id="kKe">–</div></div>
+        <div class="kpi"><div class="l">Kd após imposto</div><div class="v" id="kKd">–</div></div>
+        <div class="kpi"><div class="l">β alavancado</div><div class="v" id="kBeta">–</div></div>
+        <div class="kpi main"><div class="l">WACC</div><div class="v" id="kWacc">–</div></div>
+      </div>
+
+      <section class="card">
+        <h2>Custo do capital próprio (Ke)</h2>
+        <div class="tbl-scroll">
+        <table>
+          <thead><tr><th>Componente</th><th class="n">Valor</th><th>Fonte / observações</th></tr></thead>
+          <tbody id="tblKe"></tbody>
+        </table>
+        </div>
+        <h3>Decomposição do Ke</h3>
+        <div class="bars" id="barsKe"></div>
+        <div class="note" id="noteKe"></div>
+      </section>
+
+      <section class="card">
+        <h2>Custo médio ponderado do capital (WACC)</h2>
+        <div class="tbl-scroll">
+        <table>
+          <thead><tr><th>Componente</th><th class="n">Valor</th><th>Cálculo</th></tr></thead>
+          <tbody id="tblWacc"></tbody>
+        </table>
+        </div>
+        <div class="note" id="noteWacc"></div>
+      </section>
+
+      <section class="card">
+        <h2>Análise de sensibilidade</h2>
+        <div class="two">
+          <div>
+            <h3>Variação do Ke</h3>
+            <table><thead><tr><th class="n">Ke</th><th class="n">WACC</th><th class="n">Δ WACC</th></tr></thead><tbody id="sensKe"></tbody></table>
+            <p class="hint" id="sensKeTxt"></p>
+          </div>
+          <div>
+            <h3>Variação do Kd</h3>
+            <table><thead><tr><th class="n">Kd</th><th class="n">WACC</th><th class="n">Δ WACC</th></tr></thead><tbody id="sensKd"></tbody></table>
+            <p class="hint" id="sensKdTxt"></p>
+          </div>
+        </div>
+        <h3>WACC por combinação de Ke (linhas) e Kd (colunas)</h3>
+        <div class="tbl-scroll"><table class="matrix" id="matrix"></table></div>
+      </section>
+
+      <section class="card">
+        <h2>Taxa livre de risco: OT Portugal 10 anos</h2>
+        <div class="status" id="rfStatus"><span class="dot"></span>A carregar…</div>
+        <svg class="spark" id="spark" viewBox="0 0 600 70" preserveAspectRatio="none" role="img" aria-label="Evolução da taxa das OT a 10 anos"></svg>
+        <p class="hint" id="sparkTxt"></p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div id="fontes"></div>
+    <div>Fórmulas: β<sub>L</sub> = β<sub>u</sub> × (1 + (1 − t) × D/E) · Ke = Rf + β<sub>L</sub> × ERP + prémio de dimensão + prémio específico · Kd = encargos financeiros / dívida · WACC = Ke × E/(D+E) + Kd × (1 − t) × D/(D+E).</div>
+    <div>Ferramenta de apoio ao cálculo. Os resultados dependem dos pressupostos escolhidos e não constituem aconselhamento de investimento.</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+const BPSTAT_URL = "https://bpstat.bportugal.pt/data/v1/domains/26/datasets/690b7b36fd36c0dbe249c48cbbc39524/?lang=PT&series_ids=12099464";
+const DEFAULTS = {divida:400000, capital:300000, encargos:47580, imposto:20, meses:12, setor:"Rubber& Tires", betaOpcao:null, erpVersao:null, premDim:2, premEsp:2.5};
+const IDS = ["divida","capital","encargos","imposto","setor","meses","betaOpcao","erpVersao","premDim","premEsp"];
+
+const $ = id => document.getElementById(id);
+const pct = (v, d=2) => isFinite(v) ? (v*100).toLocaleString("pt-PT",{minimumFractionDigits:d,maximumFractionDigits:d}) + "%" : "–";
+const num = (v, d=2) => isFinite(v) ? v.toLocaleString("pt-PT",{minimumFractionDigits:d,maximumFractionDigits:d}) : "–";
+const eur = v => isFinite(v) ? v.toLocaleString("pt-PT",{maximumFractionDigits:0}) + " €" : "–";
+const pp = v => (v>=0?"+":"") + num(v*100,2) + " p.p.";
+const MESES_PT = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const mesAno = iso => { const [a,m] = String(iso).split("-"); return MESES_PT[parseInt(m,10)-1] + " " + a; };
+const dataPT = iso => iso ? new Date(iso + "T00:00:00").toLocaleDateString("pt-PT") : "–";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+let DADOS = null;
+let OT = [];            // [{data, taxa}] mais recente primeiro
+let rfOrigem = "";
+
+// ------------------------------------------------------------ arranque
+async function init(){
+  try{
+    const r = await fetch("dados.json", {cache:"no-cache"});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    DADOS = await r.json();
+  }catch(e){
+    document.querySelector("main").innerHTML = '<div class="card"><h2>Não foi possível carregar os dados</h2><p>O ficheiro <code>dados.json</code> não foi encontrado (' + esc(e.message) + '). Se abriste o <code>index.html</code> diretamente do disco, abre-o através do link do site ou de um servidor local.</p></div>';
+    return;
+  }
+  OT = DADOS.ot10.serie.slice();
+  preencherSelects();
+  lerEstado();
+  IDS.forEach(id => { $(id).addEventListener("input", calcular); $(id).addEventListener("change", calcular); });
+  $("btnPrint").onclick = () => window.print();
+  $("btnReset").onclick = () => { history.replaceState(null,"",location.pathname); aplicar(DEFAULTS); calcular(); };
+  $("btnLink").onclick = copiarLink;
+  fontes();
+  calcular();
+  atualizarRfDireto();
+}
+
+function preencherSelects(){
+  const setores = DADOS.betas.setores.slice().sort((a,b)=>a.pt.localeCompare(b.pt,"pt"));
+  $("setor").innerHTML = setores.map(s => `<option value="${esc(s.en)}">${esc(s.pt)}</option>`).join("");
+  $("betaOpcao").innerHTML = DADOS.betas.opcoes.map(o => {
+    const lbl = /^\d{4}$/.test(o) ? (o === DADOS.betas.opcoes[0] ? o + " (mais recente)" : o) : o.replace("Average:","Média");
+    return `<option value="${esc(o)}">${esc(lbl)}</option>`;
+  }).join("");
+  $("erpVersao").innerHTML = DADOS.erp.versoes.map((v,i) =>
+    `<option value="${esc(v.ficheiro)}">${esc(mesAno(v.data_atualizacao))}: ${pct(v.erp_total)}${i===0?" (mais recente)":""}</option>`).join("");
+}
+
+function aplicar(o){
+  const d = Object.assign({}, DEFAULTS, o);
+  if(!d.betaOpcao) d.betaOpcao = DADOS.betas.opcoes[0];
+  if(!d.erpVersao) d.erpVersao = DADOS.erp.versoes[0].ficheiro;
+  IDS.forEach(id => {
+    const el = $(id);
+    if(el.tagName === "SELECT"){
+      if([...el.options].some(op => op.value === String(d[id]))) el.value = d[id];
+      else if(id==="betaOpcao") el.value = DADOS.betas.opcoes[0];
+      else if(id==="erpVersao") el.value = DADOS.erp.versoes[0].ficheiro;
+      else el.selectedIndex = 0;
+    } else el.value = d[id];
+  });
+}
+
+function lerEstado(){
+  const p = new URLSearchParams(location.hash.slice(1));
+  const o = {};
+  IDS.forEach(id => { if(p.has(id)) o[id] = p.get(id); });
+  aplicar(o);
+}
+
+function copiarLink(){
+  const p = new URLSearchParams();
+  IDS.forEach(id => p.set(id, $(id).value));
+  const url = location.origin + location.pathname + "#" + p.toString();
+  history.replaceState(null,"","#" + p.toString());
+  const done = () => { $("btnLink").textContent = "Link copiado ✓"; setTimeout(()=>$("btnLink").textContent="Copiar link com valores",1800); };
+  if(navigator.clipboard) navigator.clipboard.writeText(url).then(done, ()=>prompt("Copia este link:", url));
+  else prompt("Copia este link:", url);
+}
+
+// ------------------------------------------------------------ Rf em direto
+async function atualizarRfDireto(){
+  try{
+    const r = await fetch(BPSTAT_URL);
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const js = await r.json();
+    const datas = js.dimension.reference_date.category.index;
+    let vals = js.value;
+    if(!Array.isArray(vals)) vals = datas.map((_,i)=>vals[String(i)]);
+    const serie = datas.map((d,i)=>({data:d, taxa: vals[i]==null?null:vals[i]/100})).filter(x=>x.taxa!=null);
+    serie.sort((a,b)=> b.data.localeCompare(a.data));
+    if(serie.length){ OT = serie; rfOrigem = "direto"; }
+  }catch(e){
+    rfOrigem = "guardado";
+  }
+  calcular();
+}
+
+// ------------------------------------------------------------ cálculo
+function valores(){
+  const n = id => parseFloat(String($(id).value).replace(",", "."));
+  return {
+    D: n("divida"), E: n("capital"), enc: n("encargos"), t: n("imposto")/100,
+    meses: Math.max(1, Math.round(n("meses")||1)),
+    setor: $("setor").value, betaOpcao: $("betaOpcao").value, erpVersao: $("erpVersao").value,
+    dim: (n("premDim")||0)/100, esp: (n("premEsp")||0)/100
+  };
+}
+
+function modelo(v){
+  const setor = DADOS.betas.setores.find(s => s.en === v.setor);
+  const bu = setor ? setor.betas_u[v.betaOpcao] : NaN;
+  const erpV = DADOS.erp.versoes.find(x => x.ficheiro === v.erpVersao) || DADOS.erp.versoes[0];
+  const usados = OT.slice(0, v.meses);
+  const rf = usados.reduce((a,x)=>a+x.taxa,0) / usados.length;
+  const de = v.D / v.E;
+  const bl = bu * (1 + (1 - v.t) * de);
+  const erp = erpV.erp_total;
+  const premMerc = erp * bl;
+  const ke = rf + premMerc + v.dim + v.esp;
+  const kd = v.D > 0 ? v.enc / v.D : 0;
+  const wE = v.E / (v.D + v.E), wD = v.D / (v.D + v.E);
+  const pesoE = ke * wE, pesoD = kd * (1 - v.t) * wD;
+  const wacc = pesoE + pesoD;
+  return {setor, bu, erpV, erp, usados, rf, de, bl, premMerc, ke, kd, wE, wD, pesoE, pesoD, wacc, t:v.t};
+}
+const waccDe = (m, ke, kd) => ke * m.wE + kd * (1 - m.t) * m.wD;
+
+function calcular(){
+  if(!DADOS) return;
+  const v = valores();
+  const erros = [];
+  if(!(v.E > 0)) erros.push("O capital próprio tem de ser maior que zero.");
+  if(!(v.D >= 0)) erros.push("A dívida não pode ser negativa.");
+  if(!(v.t >= 0 && v.t < 1)) erros.push("A taxa de imposto deve estar entre 0% e 100%.");
+  $("inputErr").textContent = erros.join(" ");
+  if(erros.length) return;
+
+  const m = modelo(v);
+  const ultimo = m.usados[0], primeiro = m.usados[m.usados.length-1];
+
+  $("kKe").textContent = pct(m.ke);
+  $("kKd").textContent = pct(m.kd * (1 - m.t));
+  $("kBeta").textContent = num(m.bl, 2);
+  $("kWacc").textContent = pct(m.wacc);
+
+  // ---- tabela Ke
+  const linhasKe = [
+    ["Taxa livre de risco (Rf)", pct(m.rf), `OT Portugal 10 anos, média de ${m.usados.length} ${m.usados.length===1?"mês":"meses"} (${mesAno(primeiro.data)} a ${mesAno(ultimo.data)}). Banco de Portugal`],
+    ["Prémio de risco de mercado (ERP)", pct(m.erp), `Damodaran, Portugal, versão de ${mesAno(m.erpV.data_atualizacao)}${m.erpV.rating?" · rating "+esc(m.erpV.rating):""}`],
+    ["Beta desalavancado (βu)", num(m.bu,4), `Damodaran, Europa Ocidental: ${esc(m.setor.pt)} (${m.setor.n_empresas||"?"} empresas), ${esc(v.betaOpcao.replace("Average:","média"))}`],
+    ["Estrutura de capitais (D/E)", num(m.de,4), "Dívida / capital próprio"],
+    ["Beta alavancado (βL)", num(m.bl,4), "βu × (1 + (1 − t) × D/E)"],
+  ];
+  const compKe = [
+    ["Taxa livre de risco", m.rf, "var(--bar1)"],
+    ["Prémio de risco × βL", m.premMerc, "var(--bar2)"],
+    ["Prémio de dimensão", v.dim, "var(--bar3)"],
+    ["Prémio específico", v.esp, "var(--bar4)"],
+  ];
+  $("tblKe").innerHTML = linhasKe.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="src">${r[2]}</td></tr>`).join("")
+    + `<tr><td colspan="3" style="border:none;padding:4px"></td></tr>`
+    + compKe.map(r=>`<tr><td>${r[0]}</td><td class="n">${pct(r[1])}</td><td class="src"></td></tr>`).join("")
+    + `<tr class="total"><td>Ke</td><td class="n">${pct(m.ke)}</td><td></td></tr>`;
+
+  // ---- decomposição (cascata horizontal)
+  let acc = 0; const max = m.ke || 1;
+  $("barsKe").innerHTML = compKe.map(r=>{
+    const left = acc/max*100, w = Math.max(0,r[1])/max*100; acc += r[1];
+    return `<div class="bar-row"><span>${r[0]}</span><div class="bar-track"><div class="bar" style="left:${left}%;width:${w}%;background:${r[2]}"></div></div><span style="text-align:right">${pct(r[1])}</span></div>`;
+  }).join("") + `<div class="bar-row tot"><span>Ke</span><div class="bar-track"><div class="bar" style="left:0;width:100%"></div></div><span style="text-align:right">${pct(m.ke)}</span></div>`;
+
+  const maiorKe = compKe.reduce((a,b)=> b[1]>a[1]?b:a);
+  $("noteKe").textContent = maiorKe[0] === "Prémio de risco × βL"
+    ? `Ke estimado de ${pct(m.ke)}, sustentado sobretudo pelo risco de mercado ajustado ao setor (βL × ERP = ${pct(m.premMerc)}).`
+    : `Ke estimado de ${pct(m.ke)}, resultante da combinação dos vários prémios de risco. A maior componente é: ${maiorKe[0].toLowerCase()} (${pct(maiorKe[1])}).`;
+
+  // ---- tabela WACC
+  const linhasW = [
+    ["Ke", pct(m.ke), "Ver quadro anterior"],
+    ["Kd", pct(m.kd), `Encargos financeiros / dívida = ${eur(v.enc)} / ${eur(v.D)}`],
+    ["Kd após imposto", pct(m.kd*(1-m.t)), `Kd × (1 − ${pct(m.t,1)})`],
+    ["Peso do capital próprio", pct(m.wE), "E / (D + E)"],
+    ["Peso da dívida", pct(m.wD), "D / (D + E)"],
+    ["Contributo do capital próprio", pct(m.pesoE), "Ke × peso E"],
+    ["Contributo da dívida", pct(m.pesoD), "Kd × (1 − t) × peso D"],
+  ];
+  $("tblWacc").innerHTML = linhasW.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="src">${r[2]}</td></tr>`).join("")
+    + `<tr class="total"><td>WACC</td><td class="n">${pct(m.wacc)}</td><td></td></tr>`;
+  $("noteWacc").textContent = m.pesoE >= m.pesoD
+    ? `WACC estimado de ${pct(m.wacc)}, sustentado sobretudo pelo custo do capital próprio (Ke × peso E = ${pct(m.pesoE)}).`
+    : `WACC estimado de ${pct(m.wacc)}, sustentado sobretudo pelo custo da dívida (Kd × (1 − t) × peso D = ${pct(m.pesoD)}).`;
+
+  // ---- sensibilidade
+  const passos = [-3,-2,-1,0,1,2,3];
+  const linhaSens = (val, w, atual) => `<tr${atual?' style="font-weight:700;color:var(--accent)"':''}><td class="n">${pct(val)}</td><td class="n">${pct(w)}</td><td class="n">${atual?"atual":pp(w-m.wacc)}</td></tr>`;
+  $("sensKe").innerHTML = passos.map(s=>{ const ke = m.ke + s/100; return linhaSens(ke, waccDe(m, ke, m.kd), s===0); }).join("");
+  $("sensKd").innerHTML = passos.map(s=>{ const kd = m.kd + s/100; return kd < 0 ? "" : linhaSens(kd, waccDe(m, m.ke, kd), s===0); }).join("");
+  $("sensKeTxt").textContent = `+1 p.p. no Ke aumenta o WACC em ${num(m.wE*100,2)} p.p.`;
+  $("sensKdTxt").textContent = `+1 p.p. no Kd aumenta o WACC em ${num((1-m.t)*m.wD*100,2)} p.p.`;
+
+  const passosM = [-2,-1,0,1,2];
+  let h = `<thead><tr><th class="row">Ke \\ Kd</th>${passosM.map(s=>`<th>${pct(Math.max(0,m.kd+s/100),1)}</th>`).join("")}</tr></thead><tbody>`;
+  passosM.forEach(a=>{
+    const ke = m.ke + a/100;
+    h += `<tr><th class="row">${pct(ke,1)}</th>` + passosM.map(b=>{
+      const kd = Math.max(0, m.kd + b/100);
+      return `<td class="${a===0&&b===0?"cur":""}">${pct(waccDe(m, ke, kd))}</td>`;
+    }).join("") + `</tr>`;
+  });
+  $("matrix").innerHTML = h + "</tbody>";
+
+  // ---- OT gráfico
+  desenharOT(m.usados.length);
+}
+
+function desenharOT(nUsados){
+  const s = OT.slice(0, 60).reverse();
+  if(!s.length) return;
+  const W=600,H=70,P=4;
+  const ys = s.map(x=>x.taxa), mn=Math.min(...ys), mx=Math.max(...ys), rg=(mx-mn)||1;
+  const X = i => P + i*(W-2*P)/(s.length-1||1), Y = v => H-P - (v-mn)/rg*(H-2*P);
+  const path = s.map((x,i)=>(i?"L":"M")+X(i).toFixed(1)+" "+Y(x.taxa).toFixed(1)).join(" ");
+  const x0 = X(s.length - nUsados);
+  $("spark").innerHTML =
+    (nUsados<=s.length?`<rect x="${x0}" y="0" width="${W-x0}" height="${H}" fill="var(--accent-soft)"/>`:"") +
+    `<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+  const ult = OT[0];
+  $("sparkTxt").textContent = `Últimos ${s.length} meses: mínimo ${pct(mn)}, máximo ${pct(mx)}, último ${pct(ult.taxa)} (${mesAno(ult.data)}). A zona sombreada indica os meses usados na média.`;
+  const st = $("rfStatus");
+  if(rfOrigem === "direto") st.innerHTML = `<span class="dot ok"></span>Dados em direto do Banco de Portugal (último mês: ${mesAno(ult.data)})`;
+  else if(rfOrigem === "guardado") st.innerHTML = `<span class="dot warn"></span>Sem ligação ao Banco de Portugal. A usar os dados guardados a ${dataPT(DADOS.gerado_em.slice(0,10))}`;
+  else st.innerHTML = `<span class="dot"></span>A atualizar a partir do Banco de Portugal…`;
+}
+
+function fontes(){
+  const b = DADOS.betas, e = DADOS.erp.versoes[0];
+  $("fontes").innerHTML =
+    `Fontes: <a href="https://bpstat.bportugal.pt/serie/12099464" target="_blank" rel="noopener">Banco de Portugal – BPstat, série 12099464</a> (OT 10 anos) · ` +
+    `<a href="${esc(b.fonte)}" target="_blank" rel="noopener">Damodaran – betas ${esc(b.regiao)}</a> (atualizado a ${dataPT(b.data_atualizacao)}) · ` +
+    `<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html" target="_blank" rel="noopener">Damodaran – ERP por país</a> (versão mais recente: ${mesAno(e.data_atualizacao)}). ` +
+    `Dados do Damodaran recolhidos a ${dataPT(DADOS.gerado_em.slice(0,10))}.`;
+}
+
+init();
+})();
+</script>
+</body>
+</html>
