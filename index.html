@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculadora WACC</title>
 <link rel="icon" type="image/png" href="ddr_logo.png">
-<meta name="description" content="Estimativa do custo do capital próprio (CAPM) e do WACC com dados do Banco de Portugal e de Aswath Damodaran.">
+<meta name="description" content="Estimativa do custo do capital próprio (CAPM) e do WACC com dados do Banco de Portugal, do BCE e de Aswath Damodaran.">
 <style>
 :root{
   --bg:#f6f7f9; --card:#ffffff; --ink:#1b2430; --muted:#5d6b7a; --line:#e2e6eb;
@@ -149,7 +149,7 @@ footer a{color:var(--muted)}
   <header>
     <div class="head-main">
       <h1>Calculadora WACC</h1>
-      <p class="sub">Custo médio ponderado do capital e custo do capital próprio (CAPM), com dados do Banco de Portugal e de Aswath Damodaran.</p>
+      <p class="sub">Custo médio ponderado do capital e custo do capital próprio (CAPM), com dados do Banco de Portugal, BCE e Damodaran.</p>
       <div class="actions">
         <button id="btnLink" type="button" title="Copia um link que abre a app com estes valores">Copiar link com valores</button>
         <button id="btnPrint" type="button">Imprimir / PDF</button>
@@ -179,7 +179,9 @@ footer a{color:var(--muted)}
       <select id="setor"></select>
 
       <h3>Escolhas de mercado</h3>
-      <label for="meses">Meses de OT a 10 anos para a média (Rf)</label>
+      <label for="pais">País (Rf e ERP)</label>
+      <select id="pais"></select>
+      <label for="meses">Meses da taxa a 10 anos para a média (Rf)</label>
       <div class="field"><input id="meses" type="number" min="1" max="120" step="1" inputmode="numeric"><span class="suffix">m</span></div>
       <label for="betaOpcao">βu a utilizar</label>
       <select id="betaOpcao"></select>
@@ -252,9 +254,9 @@ footer a{color:var(--muted)}
       </section>
 
       <section class="card">
-        <h2>Taxa livre de risco: OT Portugal 10 anos</h2>
+        <h2 id="rfTitulo">Taxa livre de risco: OT Portugal 10 anos</h2>
         <div class="status" id="rfStatus"><span class="dot"></span>A carregar…</div>
-        <svg class="spark" id="spark" viewBox="0 0 600 70" preserveAspectRatio="none" role="img" aria-label="Evolução da taxa das OT a 10 anos"></svg>
+        <svg class="spark" id="spark" viewBox="0 0 600 70" preserveAspectRatio="none" role="img" aria-label="Evolução da taxa de juro a 10 anos"></svg>
         <p class="hint" id="sparkTxt"></p>
       </section>
     </main>
@@ -272,8 +274,9 @@ footer a{color:var(--muted)}
 "use strict";
 
 const BPSTAT_URL = "https://bpstat.bportugal.pt/data/v1/domains/26/datasets/690b7b36fd36c0dbe249c48cbbc39524/?lang=PT&series_ids=12099464";
-const DEFAULTS = {divida:400000, capital:300000, encargos:47580, imposto:20, meses:12, setor:"Rubber& Tires", betaOpcao:null, erpVersao:null, premDim:2, premEsp:2.5};
-const IDS = ["divida","capital","encargos","imposto","setor","meses","betaOpcao","erpVersao","premDim","premEsp"];
+const BCE_URL = cod => `https://data-api.ecb.europa.eu/service/data/IRS/M.${cod}.L.L40.CI.0000.EUR.N.Z?format=csvdata&startPeriod=${new Date().getFullYear()-11}-01`;
+const DEFAULTS = {pais:"PT", divida:400000, capital:300000, encargos:47580, imposto:20, meses:12, setor:"Rubber& Tires", betaOpcao:null, erpVersao:null, premDim:2, premEsp:2.5};
+const IDS = ["pais","divida","capital","encargos","imposto","setor","meses","betaOpcao","erpVersao","premDim","premEsp"];
 
 const $ = id => document.getElementById(id);
 const pct = (v, d=2) => isFinite(v) ? (v*100).toLocaleString("pt-PT",{minimumFractionDigits:d,maximumFractionDigits:d}) + "%" : "–";
@@ -286,8 +289,11 @@ const dataPT = iso => iso ? new Date(iso + "T00:00:00").toLocaleDateString("pt-P
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 let DADOS = null;
-let OT = [];            // [{data, taxa}] mais recente primeiro
+let OT = [];            // [{data, taxa}] do país escolhido, mais recente primeiro
 let rfOrigem = "";
+let PAISES = [];        // [{codigo, nome, erp_versoes, rf_serie}]
+let PAIS = null;        // país escolhido
+const RF = {};          // cache por país: {serie, origem: "direto"|"guardado"|"", aPedir}
 
 // ------------------------------------------------------------ arranque
 async function init(){
@@ -299,39 +305,52 @@ async function init(){
     document.querySelector("main").innerHTML = '<div class="card"><h2>Não foi possível carregar os dados</h2><p>O ficheiro <code>dados.json</code> não foi encontrado (' + esc(e.message) + '). Se abriste o <code>index.html</code> diretamente do disco, abre-o através do link do site ou de um servidor local.</p></div>';
     return;
   }
-  OT = DADOS.ot10.serie.slice();
+  PAISES = (DADOS.paises && DADOS.paises.length) ? DADOS.paises
+    : [{codigo:"PT", nome:"Portugal", nome_en:"Portugal", erp_versoes: DADOS.erp.versoes}];
+  PAISES.forEach(p => { RF[p.codigo] = {serie: (p.codigo==="PT" ? DADOS.ot10.serie : p.rf_serie || []).slice(), origem:""}; });
   preencherSelects();
   lerEstado();
   IDS.forEach(id => { $(id).addEventListener("input", calcular); $(id).addEventListener("change", calcular); });
+  $("pais").addEventListener("change", () => { mudarPais($("pais").value, $("erpVersao").value); calcular(); });
   $("btnPrint").onclick = () => window.print();
   $("btnReset").onclick = () => { history.replaceState(null,"",location.pathname); aplicar(DEFAULTS); calcular(); };
   $("btnLink").onclick = copiarLink;
-  fontes();
   calcular();
-  atualizarRfDireto();
 }
 
 function preencherSelects(){
+  const ord = PAISES.slice().sort((a,b)=> a.codigo==="PT" ? -1 : b.codigo==="PT" ? 1 : a.nome.localeCompare(b.nome,"pt"));
+  $("pais").innerHTML = ord.map(p => `<option value="${esc(p.codigo)}">${esc(p.nome)}</option>`).join("");
   const setores = DADOS.betas.setores.slice().sort((a,b)=>a.pt.localeCompare(b.pt,"pt"));
   $("setor").innerHTML = setores.map(s => `<option value="${esc(s.en)}">${esc(s.pt)}</option>`).join("");
   $("betaOpcao").innerHTML = DADOS.betas.opcoes.map(o => {
     const lbl = /^\d{4}$/.test(o) ? (o === DADOS.betas.opcoes[0] ? o + " (mais recente)" : o) : o.replace("Average:","Média");
     return `<option value="${esc(o)}">${esc(lbl)}</option>`;
   }).join("");
-  $("erpVersao").innerHTML = DADOS.erp.versoes.map((v,i) =>
+}
+
+// muda o país: ERP disponíveis, série da taxa a 10 anos e pedido em direto
+function mudarPais(cod, erpPreferido){
+  PAIS = PAISES.find(p => p.codigo === cod) || PAISES[0];
+  $("pais").value = PAIS.codigo;
+  $("erpVersao").innerHTML = PAIS.erp_versoes.map((v,i) =>
     `<option value="${esc(v.ficheiro)}">${esc(mesAno(v.data_atualizacao))}: ${pct(v.erp_total)}${i===0?" (mais recente)":""}</option>`).join("");
+  $("erpVersao").value = PAIS.erp_versoes.some(v => v.ficheiro === erpPreferido) ? erpPreferido : PAIS.erp_versoes[0].ficheiro;
+  OT = RF[PAIS.codigo].serie;
+  rfOrigem = RF[PAIS.codigo].origem;
+  atualizarRfDireto(PAIS.codigo);
 }
 
 function aplicar(o){
   const d = Object.assign({}, DEFAULTS, o);
   if(!d.betaOpcao) d.betaOpcao = DADOS.betas.opcoes[0];
-  if(!d.erpVersao) d.erpVersao = DADOS.erp.versoes[0].ficheiro;
+  mudarPais(d.pais, d.erpVersao);
   IDS.forEach(id => {
+    if(id === "pais" || id === "erpVersao") return;
     const el = $(id);
     if(el.tagName === "SELECT"){
       if([...el.options].some(op => op.value === String(d[id]))) el.value = d[id];
       else if(id==="betaOpcao") el.value = DADOS.betas.opcoes[0];
-      else if(id==="erpVersao") el.value = DADOS.erp.versoes[0].ficheiro;
       else el.selectedIndex = 0;
     } else el.value = d[id];
   });
@@ -355,22 +374,44 @@ function copiarLink(){
 }
 
 // ------------------------------------------------------------ Rf em direto
-async function atualizarRfDireto(){
-  try{
-    const r = await fetch(BPSTAT_URL);
-    if(!r.ok) throw new Error("HTTP " + r.status);
-    const js = await r.json();
-    const datas = js.dimension.reference_date.category.index;
-    let vals = js.value;
-    if(!Array.isArray(vals)) vals = datas.map((_,i)=>vals[String(i)]);
-    const serie = datas.map((d,i)=>({data:d, taxa: vals[i]==null?null:vals[i]/100})).filter(x=>x.taxa!=null);
-    serie.sort((a,b)=> b.data.localeCompare(a.data));
-    if(serie.length){ OT = serie; rfOrigem = "direto"; }
-  }catch(e){
-    rfOrigem = "guardado";
-  }
-  calcular();
+async function lerBPstat(){
+  const r = await fetch(BPSTAT_URL);
+  if(!r.ok) throw new Error("HTTP " + r.status);
+  const js = await r.json();
+  const datas = js.dimension.reference_date.category.index;
+  let vals = js.value;
+  if(!Array.isArray(vals)) vals = datas.map((_,i)=>vals[String(i)]);
+  return datas.map((d,i)=>({data:d, taxa: vals[i]==null?null:vals[i]/100})).filter(x=>x.taxa!=null);
 }
+
+async function lerBCE(cod){
+  const r = await fetch(BCE_URL(cod));
+  if(!r.ok) throw new Error("HTTP " + r.status);
+  const linhas = (await r.text()).trim().split(/\r?\n/);
+  const cab = linhas[0].split(","), iP = cab.indexOf("TIME_PERIOD"), iV = cab.indexOf("OBS_VALUE");
+  // as colunas de código vêm antes dos textos descritivos (que podem ter vírgulas)
+  return linhas.slice(1).map(l => { const c = l.split(","); return {data:c[iP], taxa: parseFloat(c[iV])/100}; })
+    .filter(x => x.data && isFinite(x.taxa));
+}
+
+async function atualizarRfDireto(cod){
+  const c = RF[cod];
+  if(c.origem === "direto" || c.aPedir) return;
+  c.aPedir = true;
+  try{
+    const serie = cod === "PT" ? await lerBPstat() : await lerBCE(cod);
+    serie.sort((a,b)=> b.data.localeCompare(a.data));
+    if(!serie.length) throw new Error("sem dados");
+    c.serie = serie; c.origem = "direto";
+  }catch(e){
+    c.origem = "guardado";
+  }
+  c.aPedir = false;
+  if(PAIS && PAIS.codigo === cod){ OT = c.serie; rfOrigem = c.origem; calcular(); }
+}
+
+const rfNome = () => PAIS.codigo === "PT" ? "OT Portugal 10 anos" : `Obrigações do Estado a 10 anos (${PAIS.nome})`;
+const rfFonte = () => PAIS.codigo === "PT" ? "Banco de Portugal" : "BCE";
 
 // ------------------------------------------------------------ cálculo
 function valores(){
@@ -386,7 +427,7 @@ function valores(){
 function modelo(v){
   const setor = DADOS.betas.setores.find(s => s.en === v.setor);
   const bu = setor ? setor.betas_u[v.betaOpcao] : NaN;
-  const erpV = DADOS.erp.versoes.find(x => x.ficheiro === v.erpVersao) || DADOS.erp.versoes[0];
+  const erpV = PAIS.erp_versoes.find(x => x.ficheiro === v.erpVersao) || PAIS.erp_versoes[0];
   const usados = OT.slice(0, v.meses);
   const rf = usados.reduce((a,x)=>a+x.taxa,0) / usados.length;
   const de = v.D / v.E;
@@ -412,6 +453,7 @@ function calcular(){
   $("inputErr").textContent = erros.join(" ");
   if(erros.length) return;
 
+  if(!OT.length){ $("inputErr").textContent = "Sem dados da taxa a 10 anos para este país."; return; }
   const m = modelo(v);
   const ultimo = m.usados[0], primeiro = m.usados[m.usados.length-1];
 
@@ -420,7 +462,7 @@ function calcular(){
     ["Dívida (D)", eur(v.D)], ["Capital próprio (E)", eur(v.E)],
     ["Encargos financeiros", eur(v.enc)], ["Taxa de imposto", pct(v.t,1)],
     ["Setor", esc(m.setor.pt)], ["βu utilizado", esc(v.betaOpcao.replace("Average:","Média")) + " · " + num(m.bu,4)],
-    ["Rf: média das OT 10 anos", m.usados.length + " meses"], ["ERP (Damodaran)", mesAno(m.erpV.data_atualizacao) + " · " + pct(m.erp)],
+    ["Rf: taxa a 10 anos", esc(PAIS.nome) + " · média de " + m.usados.length + " meses"], ["ERP (Damodaran)", mesAno(m.erpV.data_atualizacao) + " · " + pct(m.erp)],
     ["Prémio de dimensão", pct(v.dim)], ["Prémio específico", pct(v.esp)],
   ];
   $("printResumo").innerHTML = resumo.map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join("");
@@ -433,8 +475,8 @@ function calcular(){
 
   // ---- tabela Ke
   const linhasKe = [
-    ["Taxa livre de risco (Rf)", pct(m.rf), `OT Portugal 10 anos, média de ${m.usados.length} ${m.usados.length===1?"mês":"meses"} (${mesAno(primeiro.data)} a ${mesAno(ultimo.data)}). Banco de Portugal`],
-    ["Prémio de risco de mercado (ERP)", pct(m.erp), `Damodaran, Portugal, versão de ${mesAno(m.erpV.data_atualizacao)}${m.erpV.rating?" · rating "+esc(m.erpV.rating):""}`],
+    ["Taxa livre de risco (Rf)", pct(m.rf), `${esc(rfNome())}, média de ${m.usados.length} ${m.usados.length===1?"mês":"meses"} (${mesAno(primeiro.data)} a ${mesAno(ultimo.data)}). ${rfFonte()}`],
+    ["Prémio de risco de mercado (ERP)", pct(m.erp), `Damodaran, ${esc(PAIS.nome)}, versão de ${mesAno(m.erpV.data_atualizacao)}${m.erpV.rating?" · rating "+esc(m.erpV.rating):""}`],
     ["Beta desalavancado (βu)", num(m.bu,4), `Damodaran, Europa Ocidental: ${esc(m.setor.pt)} (${m.setor.n_empresas||"?"} empresas), ${esc(v.betaOpcao.replace("Average:","média"))}`],
     ["Estrutura de capitais (D/E)", num(m.de,4), "Dívida / capital próprio"],
     ["Beta alavancado (βL)", num(m.bl,4), "βu × (1 + (1 − t) × D/E)"],
@@ -499,6 +541,7 @@ function calcular(){
 
   // ---- OT gráfico
   desenharOT(m.usados.length);
+  fontes();
 }
 
 function cascata(id, comps, rotTotal, total){
@@ -522,16 +565,20 @@ function desenharOT(nUsados){
     `<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
   const ult = OT[0];
   $("sparkTxt").textContent = `Últimos ${s.length} meses: mínimo ${pct(mn)}, máximo ${pct(mx)}, último ${pct(ult.taxa)} (${mesAno(ult.data)}). A zona sombreada indica os meses usados na média.`;
-  const st = $("rfStatus");
-  if(rfOrigem === "direto") st.innerHTML = `<span class="dot ok"></span>Dados em direto do Banco de Portugal (último mês: ${mesAno(ult.data)})`;
-  else if(rfOrigem === "guardado") st.innerHTML = `<span class="dot warn"></span>Sem ligação ao Banco de Portugal. A usar os dados guardados a ${dataPT(DADOS.gerado_em.slice(0,10))}`;
-  else st.innerHTML = `<span class="dot"></span>A atualizar a partir do Banco de Portugal…`;
+  $("rfTitulo").textContent = "Taxa livre de risco: " + rfNome();
+  const st = $("rfStatus"), f = PAIS.codigo === "PT" ? "do Banco de Portugal" : "do BCE";
+  if(rfOrigem === "direto") st.innerHTML = `<span class="dot ok"></span>Dados em direto ${f} (último mês: ${mesAno(ult.data)})`;
+  else if(rfOrigem === "guardado") st.innerHTML = `<span class="dot warn"></span>Sem ligação ${PAIS.codigo === "PT" ? "ao Banco de Portugal" : "ao BCE"}. A usar os dados guardados a ${dataPT(DADOS.gerado_em.slice(0,10))}`;
+  else st.innerHTML = `<span class="dot"></span>A atualizar a partir ${f}…`;
 }
 
 function fontes(){
-  const b = DADOS.betas, e = DADOS.erp.versoes[0];
+  const b = DADOS.betas, e = PAIS.erp_versoes[0];
+  const rfLink = PAIS.codigo === "PT"
+    ? `<a href="https://bpstat.bportugal.pt/serie/12099464" target="_blank" rel="noopener">Banco de Portugal – BPstat, série 12099464</a> (OT 10 anos)`
+    : `<a href="https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.${esc(PAIS.codigo)}.L.L40.CI.0000.EUR.N.Z" target="_blank" rel="noopener">BCE – taxa de juro de longo prazo, ${esc(PAIS.nome)}</a> (10 anos)`;
   $("fontes").innerHTML =
-    `Fontes: <a href="https://bpstat.bportugal.pt/serie/12099464" target="_blank" rel="noopener">Banco de Portugal – BPstat, série 12099464</a> (OT 10 anos) · ` +
+    `Fontes: ${rfLink} · ` +
     `<a href="${esc(b.fonte)}" target="_blank" rel="noopener">Damodaran – betas ${esc(b.regiao)}</a> (atualizado a ${dataPT(b.data_atualizacao)}) · ` +
     `<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html" target="_blank" rel="noopener">Damodaran – ERP por país</a> (versão mais recente: ${mesAno(e.data_atualizacao)}). ` +
     `Dados do Damodaran recolhidos a ${dataPT(DADOS.gerado_em.slice(0,10))}.`;

@@ -1,8 +1,12 @@
 {
- "gerado_em": "2026-12-02T09:29:29+00:00",
+ "gerado_em": "2026-12-03T20:02:51+00:00",
  "ot10": {
   "fonte": "Banco de Portugal – BPstat, série 12099464",
   "serie": [
+   {
+    "data": "2026-11-30",
+    "taxa": 0.0374
+   },
    {
     "data": "2026-10-31",
     "taxa": 0.0392
@@ -2917,5 +2921,10567 @@
     }
    }
   ]
- }
+ },
+ "paises": [
+  {
+   "codigo": "PT",
+   "nome": "Portugal",
+   "nome_en": "Portugal",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.055841410283049606,
+     "crp": 0.014641410283049603,
+     "erp_maduro": 0.0412,
+     "rating": "A3"
+    }
+   ]
+  },
+  {
+   "codigo": "ES",
+   "nome": "Espanha",
+   "nome_en": "Spain",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.06574612454592753,
+     "crp": 0.023646124545927533,
+     "erp_maduro": 0.0421,
+     "rating": "Baa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.060721880377399465,
+     "crp": 0.019521880377399468,
+     "erp_maduro": 0.0412,
+     "rating": "Baa1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.04066
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.03935
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03635
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.03534
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.03413
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03488
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.03448
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.03385
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.03174
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.03268
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.03271
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.03173
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.03147
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.03262
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.03256
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.03241
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.03164
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.03204
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.03229
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03391
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.031
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.03173
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.02886
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.03053
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.02963
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.02986
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.03069
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.03275
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.03349
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.03299
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.03271
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.03189
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.03268
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.03175
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.03117
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.03646
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.03946
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.03713
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.03571
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0349
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.03398
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.03413
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.03398
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.03433
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.03385
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.03204
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.03088
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.03065
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.03293
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.02917
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.02146
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.02314
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0263
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.02041
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.01685
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.01218
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.01106
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.00663
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.00412
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.00473
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.00468
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.00327
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.00214
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.00331
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.00448
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.00519
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.00369
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.00308
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.00225
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.00075
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.00039
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.00093
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.00167
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.00272
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.00293
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.00371
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.00511
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.00742
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.00824
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.00523
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.00272
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0042
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.00435
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.00386
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.00203
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.0018
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.00141
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.00354
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.00496
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.00873
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.01049
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.01134
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.01306
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.01376
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.01423
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.01587
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.01595
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.01459
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.01396
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.01325
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.01371
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.01389
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.01206
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.01334
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.01509
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.01473
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.01443
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.01486
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.01605
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.01537
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.01483
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.01599
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.01453
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.01571
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.01613
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.01717
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.01703
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.01458
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0144
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.01426
+    }
+   ]
+  },
+  {
+   "codigo": "DE",
+   "nome": "Alemanha",
+   "nome_en": "Germany",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.042,
+     "crp": 0,
+     "erp_maduro": 0.042,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.0477,
+     "crp": 0,
+     "erp_maduro": 0.0477,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.0423,
+     "crp": 0,
+     "erp_maduro": 0.0423,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.0421,
+     "crp": 0,
+     "erp_maduro": 0.0421,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.0412,
+     "crp": 0,
+     "erp_maduro": 0.0412,
+     "rating": "Aaa"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.03416
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.03473
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03185
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0307
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.02964
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03045
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.03
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0291
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.02744
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.02807
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.02813
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.02657
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.02617
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.02693
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.02674
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.02631
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0252
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.02562
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.02511
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.02741
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.02405
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.02484
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.02178
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.02305
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.02228
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.02166
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.02208
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.02458
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.02484
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.02518
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.02446
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.02349
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.02331
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.02175
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.02101
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.02602
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.02823
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0266
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.02545
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.02457
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.02377
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.02341
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.02359
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.02383
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0237
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.02192
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.02085
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.02066
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.02186
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.01796
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.01033
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.01082
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.01446
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.00953
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.00745
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.00282
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2022-01",
+     "taxa": -0.00115
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.00383
+    },
+    {
+     "data": "2021-11",
+     "taxa": -0.00312
+    },
+    {
+     "data": "2021-10",
+     "taxa": -0.00206
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.00363
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.00539
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.0045
+    },
+    {
+     "data": "2021-06",
+     "taxa": -0.00288
+    },
+    {
+     "data": "2021-05",
+     "taxa": -0.00223
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.00325
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.00364
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.00446
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.00583
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.00618
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.00614
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.00607
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.00524
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.00522
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.00523
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.00434
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.00516
+    },
+    {
+     "data": "2020-04",
+     "taxa": -0.0045
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.0054
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.0047
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.0031
+    },
+    {
+     "data": "2019-12",
+     "taxa": -0.003
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.0035
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.0047
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.0059
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.0065
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.0039
+    },
+    {
+     "data": "2019-06",
+     "taxa": -0.0031
+    },
+    {
+     "data": "2019-05",
+     "taxa": -0.0013
+    },
+    {
+     "data": "2019-04",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0001
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0006
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0013
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0019
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.004
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0037
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0029
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0028
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0033
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0045
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0048
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0053
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0066
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0047
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.003
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0037
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0035
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0035
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0046
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0034
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0022
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0035
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0019
+    }
+   ]
+  },
+  {
+   "codigo": "AT",
+   "nome": "Áustria",
+   "nome_en": "Austria",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.045398677011573456,
+     "crp": 0.003398677011573454,
+     "erp_maduro": 0.042,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.0517095995065455,
+     "crp": 0.004009599506545505,
+     "erp_maduro": 0.0477,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.04585507581377215,
+     "crp": 0.0035550758137721547,
+     "erp_maduro": 0.0423,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.04616232361225311,
+     "crp": 0.004062323612253107,
+     "erp_maduro": 0.0421,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.04608047009434987,
+     "crp": 0.004880470094349867,
+     "erp_maduro": 0.0412,
+     "rating": "Aa1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.036898
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.036867
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.034125
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.033239
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.032074
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.032979
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.033033
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.032399
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.030654
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.030763
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.030974
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.029705
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.029352
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.030244
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.030253
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.030137
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.029443
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.029799
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.029821
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03149
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.028587
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.029085
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.026203
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.027721
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.027438
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.026895
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.027626
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.029776
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.030384
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.030161
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.029861
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.028535
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.028929
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.027596
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.026803
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.032107
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.034856
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.032942
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.031801
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.031249
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.030451
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.030317
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.030285
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.030597
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.030437
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.028076
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0274
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.027031
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.029161
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.024592
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.016802
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.017014
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.020707
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.015363
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.012857
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.007207
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.005391
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.001813
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.000455
+    },
+    {
+     "data": "2021-11",
+     "taxa": -8.8e-05
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.000837
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.00076
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.00225
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.001302
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.000229
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.000803
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.000409
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.000887
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.001969
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.003995
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.004224
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.004114
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.00398
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.003174
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.0028
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.002485
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.001309
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.000974
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.000458
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.000938
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.002574
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.000868
+    },
+    {
+     "data": "2019-12",
+     "taxa": -0.000439
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.000861
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.001974
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.003024
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.003737
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.001037
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.000301
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.002381
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.003143
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.003766
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.004513
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.00452
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.005198
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.006201
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.006875
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.006654
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.005973
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.00596
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.007064
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.007606
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.007625
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.008134
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.008357
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.006692
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.005027
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.005145
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.006062
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.005911
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.006062
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.007292
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.005547
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.006517
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.004903
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.005924
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.005899
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.005705
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.005345
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.004916
+    }
+   ]
+  },
+  {
+   "codigo": "BE",
+   "nome": "Bélgica",
+   "nome_en": "Belgium",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.05072785839763368,
+     "crp": 0.008727858397633674,
+     "erp_maduro": 0.042,
+     "rating": "A1"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.056452209790575886,
+     "crp": 0.008752209790575883,
+     "erp_maduro": 0.0477,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.050060069127288796,
+     "crp": 0.007760069127288798,
+     "erp_maduro": 0.0423,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.050967296704722824,
+     "crp": 0.008867296704722825,
+     "erp_maduro": 0.0421,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.0485207051415248,
+     "crp": 0.007320705141524802,
+     "erp_maduro": 0.0412,
+     "rating": "Aa3"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0438
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0412
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0376
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0364
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0351
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.036
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0359
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0351
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.033
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.032
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0301
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.031
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.028
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0292
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0284
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0279
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0283
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0312
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0301
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0291
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0295
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0281
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.027
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0352
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0322
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0296
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0279
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.027
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0265
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0284
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0245
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0171
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.018
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0213
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0158
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.013
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0003
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0007
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0001
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.0014
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.0003
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0012
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0018
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0004
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.0021
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.0036
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.0039
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.0038
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.0034
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.0025
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.0021
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.0017
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0004
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.0002
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.0013
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.0003
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0001
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.0016
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.0024
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.0028
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0041
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0047
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0054
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0085
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0071
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0068
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0087
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0097
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.007
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0053
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.007
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0073
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0062
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0087
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0087
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.007
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0061
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0057
+    }
+   ]
+  },
+  {
+   "codigo": "BG",
+   "nome": "Bulgária",
+   "nome_en": "Bulgaria",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.06178314570130299,
+     "crp": 0.01978314570130299,
+     "erp_maduro": 0.042,
+     "rating": "Baa1"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.07103922610820235,
+     "crp": 0.023339226108202347,
+     "erp_maduro": 0.0477,
+     "rating": "Baa1"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.06299351767277012,
+     "crp": 0.020693517672770126,
+     "erp_maduro": 0.0423,
+     "rating": "Baa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.06574612454592753,
+     "crp": 0.023646124545927533,
+     "erp_maduro": 0.0421,
+     "rating": "Baa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.060721880377399465,
+     "crp": 0.019521880377399468,
+     "erp_maduro": 0.0412,
+     "rating": "Baa1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0395
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0394
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0401
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0403
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0421
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0273
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0185
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0177
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0162
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0162
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0109
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0061
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.0019
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0019
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.002
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.002
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.002
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.005
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0068
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.002
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.002
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0012
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0018
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.0022
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.0035
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.0035
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0043
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0032
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0048
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.005
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0067
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0068
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0074
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0092
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0102
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.009
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0102
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0133
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.014
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0166
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.017
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0165
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.017
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0174
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0178
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0173
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0175
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0177
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.018
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0182
+    }
+   ]
+  },
+  {
+   "codigo": "CY",
+   "nome": "Chipre",
+   "nome_en": "Cyprus",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.06445400456719644,
+     "crp": 0.02325400456719643,
+     "erp_maduro": 0.0412,
+     "rating": "Baa2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0404
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0392
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0362
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0352
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.034
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0348
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0317
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.03
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0287
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0286
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0295
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0292
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.029
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0286
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.029
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.031
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0289
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0281
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0291
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0291
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0302
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0324
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0334
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.033
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0327
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0413
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0399
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0384
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0374
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0397
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0401
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0415
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0413
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0419
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.042
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0419
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.042
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.037
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0307
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0342
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0269
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0226
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0192
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0159
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0086
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0064
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0055
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0039
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0023
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0025
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0036
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0054
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0041
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0039
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.003
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.0021
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0019
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.0029
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0089
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0095
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0169
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0187
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0126
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0056
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0061
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0051
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.0048
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0066
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0082
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0134
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0149
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0174
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.02
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0222
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0234
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0241
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0235
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0201
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0222
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0208
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0261
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0252
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0212
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0183
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0193
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0168
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0158
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0154
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0184
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.022
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0249
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0257
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0284
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0303
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0334
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0347
+    }
+   ]
+  },
+  {
+   "codigo": "HR",
+   "nome": "Croácia",
+   "nome_en": "Croatia",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.06445400456719644,
+     "crp": 0.02325400456719643,
+     "erp_maduro": 0.0412,
+     "rating": "Baa2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0359
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0359
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0358
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0358
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0357
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0357
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0292
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0298
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0299
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0298
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.032
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0333
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.034
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0334
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.033
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0339
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0418
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0395
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0374
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0373
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0371
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0372
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0386
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0376
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0365
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0357
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0402
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0318
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0248
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0302
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0296
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0244
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0208
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0123
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.007
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0038
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0032
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0032
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0037
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0043
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0045
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0049
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.005
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.005
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0051
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0052
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0063
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.0073
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0085
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0097
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0091
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0124
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0061
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.0053
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0047
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.0049
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0106
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0136
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0169
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0182
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0207
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0231
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0223
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0204
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0207
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0209
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0214
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0218
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0226
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.022
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0216
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0212
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0219
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0227
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0235
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0247
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0265
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0266
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0271
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0287
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0278
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0283
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0301
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0298
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0274
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0271
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.028
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0295
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0301
+    }
+   ]
+  },
+  {
+   "codigo": "SK",
+   "nome": "Eslováquia",
+   "nome_en": "Slovakia",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.05153511314097619,
+     "crp": 0.01033511314097619,
+     "erp_maduro": 0.0412,
+     "rating": "A2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0431
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.041637
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.038496
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.037297
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.036233
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.035121
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.035583
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.035027
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.032731
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.034659
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.033725
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.033946
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.034753
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.03454
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.034287
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.034291
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.034888
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.034916
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03513
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.032229
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.034335
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.032161
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.033306
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.03329
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.03358
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.033845
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.035912
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.036917
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.036909
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.036788
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.03513
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.035116
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.033861
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.033141
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.038629
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.041228
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.039051
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.037965
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.03687
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.03621
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.035919
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.036558
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.035804
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.03401
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.032518
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.031957
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.033663
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.035482
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.028719
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.02028
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.021442
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.023818
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.018659
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.015285
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.00993
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.007126
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.002524
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.000194
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.000186
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.001341
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.000757
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.00249
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.001382
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.000256
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.000683
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.000554
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.000548
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.001825
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.004343
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.005247
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.003935
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.003474
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.002692
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.00224
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.00159
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.000402
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.005597
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.006916
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.000353
+    },
+    {
+     "data": "2020-02",
+     "taxa": -1.8e-05
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.001333
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.001253
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.000878
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.001964
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.003364
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.003412
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.00018
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.002492
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.004488
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.005668
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.006754
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.00781
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.008775
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.009382
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.010051
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.010663
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.00977
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.009239
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.009434
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.010135
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.007522
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.007495
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.008028
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.007652
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.00689
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.006658
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.007594
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.008288
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.00816
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.008277
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.009272
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.008602
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.010348
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.01058
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.010864
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.01092
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.01028
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.010086
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.007229
+    }
+   ]
+  },
+  {
+   "codigo": "SI",
+   "nome": "Eslovénia",
+   "nome_en": "Slovenia",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.052473430077160405,
+     "crp": 0.010473430077160405,
+     "erp_maduro": 0.042,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06005606088081301,
+     "crp": 0.012356060880813008,
+     "erp_maduro": 0.0477,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.055841410283049606,
+     "crp": 0.014641410283049603,
+     "erp_maduro": 0.0412,
+     "rating": "A3"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0399
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0386
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0354
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0347
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.034
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0311
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0311
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0317
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0302
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.031
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0328
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0293
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.031
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0289
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0297
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0299
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0322
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.032
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0322
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0306
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0367
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0347
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0348
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.034
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0315
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0334
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0354
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0352
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0356
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0251
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.017
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0171
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.02102
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0209
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0182
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0155
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0104
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.007
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.004
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0017
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0017
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0005
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.0009
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0021
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0003
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.0017
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.0023
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.0018
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.0013
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.0008
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.00102
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0009
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0042
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0074
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0027
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0004
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0009
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.0001
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.0009
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.0016
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.0006
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.0001
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0019
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0038
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0052
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0067
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0087
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0101
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0092
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0089
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0111
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0114
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0088
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0097
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0109
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0115
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0086
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.01
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0101
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0089
+    }
+   ]
+  },
+  {
+   "codigo": "EE",
+   "nome": "Estónia",
+   "nome_en": "Estonia",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.05072785839763368,
+     "crp": 0.008727858397633674,
+     "erp_maduro": 0.042,
+     "rating": "A1"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.05799671740067751,
+     "crp": 0.01029671740067751,
+     "erp_maduro": 0.0477,
+     "rating": "A1"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.051429493090927994,
+     "crp": 0.009129493090928,
+     "erp_maduro": 0.0423,
+     "rating": "A1"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05253211377026215,
+     "crp": 0.010432113770262149,
+     "erp_maduro": 0.0421,
+     "rating": "A1"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.049812594284146826,
+     "crp": 0.008612594284146825,
+     "erp_maduro": 0.0412,
+     "rating": "A1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0427
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0383
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0375
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.036
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.034
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0328
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0311
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.033
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0324
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0327
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0322
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0323
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.032
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0351
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.035
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0343
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0351
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0356
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.038
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0377
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0371
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0364
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0349
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0349
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0367
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0425
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0415
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0409
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0394
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0394
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0389
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0396
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0383
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0346
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0375
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0407
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0293
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0238
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0266
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0248
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0191
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0149
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.012
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0011
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.002
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0018
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0003
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0009
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0013
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0009
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0005
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.0011
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.0019
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.0018
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.0014
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.0008
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.0001
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0005
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0014
+    }
+   ]
+  },
+  {
+   "codigo": "FI",
+   "nome": "Finlândia",
+   "nome_en": "Finland",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.045398677011573456,
+     "crp": 0.003398677011573454,
+     "erp_maduro": 0.042,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.0517095995065455,
+     "crp": 0.004009599506545505,
+     "erp_maduro": 0.0477,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.04585507581377215,
+     "crp": 0.0035550758137721547,
+     "erp_maduro": 0.0423,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.04616232361225311,
+     "crp": 0.004062323612253107,
+     "erp_maduro": 0.0421,
+     "rating": "Aa1"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.04608047009434987,
+     "crp": 0.004880470094349867,
+     "erp_maduro": 0.0412,
+     "rating": "Aa1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.03821
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.038
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03522
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.03426
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03399
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.03383
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.03323
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.03161
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.03254
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.03165
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.03035
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.03013
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.03092
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.03045
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.02899
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.02952
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.02941
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03116
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.02821
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.02945
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.02645
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.02814
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.02747
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.02718
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.02778
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.03003
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.03051
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.03004
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.02944
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0285
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.02884
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.02796
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.02676
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.032
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.03466
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.03246
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.03147
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.03074
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.03003
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.02984
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.02956
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.02979
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.02943
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.02774
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.02707
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.02691
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.02895
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.02533
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.01625
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.01718
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.02062
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0143
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.01178
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.00716
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.00511
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.00179
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.00062
+    },
+    {
+     "data": "2021-11",
+     "taxa": -1e-05
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.00082
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.00066
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.00212
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.00096
+    },
+    {
+     "data": "2021-06",
+     "taxa": -0.00017
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.00047
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.00079
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.00126
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.00218
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.00378
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.00413
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.00401
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.00381
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.00298
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.0025
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.00209
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.00177
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.00119
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.00027
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.00119
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.00235
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.00067
+    },
+    {
+     "data": "2019-12",
+     "taxa": -0.00035
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.0008
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.00206
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.00298
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.00351
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.00089
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.00051
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.00249
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.00343
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.00352
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.00385
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.00486
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.00554
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.00662
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.00727
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.00662
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.00557
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.00533
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.00631
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.00702
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.00838
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.00675
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0051
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0052
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.006
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0065
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0076
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0056
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0049
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0038
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0051
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0052
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.005
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0046
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0041
+    }
+   ]
+  },
+  {
+   "codigo": "FR",
+   "nome": "França",
+   "nome_en": "France",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.04941867963798863,
+     "crp": 0.007418679637988621,
+     "erp_maduro": 0.042,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.056452209790575886,
+     "crp": 0.008752209790575883,
+     "erp_maduro": 0.0477,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.050060069127288796,
+     "crp": 0.007760069127288798,
+     "erp_maduro": 0.0423,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.050967296704722824,
+     "crp": 0.008867296704722825,
+     "erp_maduro": 0.0421,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.04722881599890278,
+     "crp": 0.006028815998902777,
+     "erp_maduro": 0.0412,
+     "rating": "Aa2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0489
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0444
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.04
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0385
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0368
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0374
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0373
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0364
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.034
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0356
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0351
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0342
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0324
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0343
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0315
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0332
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0301
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0299
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.029
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0315
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0303
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0297
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0282
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0285
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0274
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0265
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0324
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0311
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0293
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.029
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0292
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0287
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0269
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0262
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0258
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0277
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0241
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0169
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0171
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0206
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0152
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0128
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0068
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0005
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.001
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.002
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0004
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.0012
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.0001
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0021
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.0001
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.0007
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.0015
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.0031
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.0034
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.0032
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.003
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.0021
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.0017
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.0015
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.0003
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0006
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.0005
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.0018
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.0001
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0004
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.0002
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.0016
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.0027
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.0034
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.0007
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0008
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.003
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0037
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0055
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0065
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.007
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0076
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0082
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.007
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0067
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0085
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0067
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.007
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0071
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0084
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0066
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0088
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0102
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0103
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0086
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0067
+    }
+   ]
+  },
+  {
+   "codigo": "GR",
+   "nome": "Grécia",
+   "nome_en": "Greece",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.06920182533929162,
+     "crp": 0.027201825339291618,
+     "erp_maduro": 0.042,
+     "rating": "Baa3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.07979143589877824,
+     "crp": 0.03209143589877824,
+     "erp_maduro": 0.0477,
+     "rating": "Baa3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.07075358680005893,
+     "crp": 0.028453586800058932,
+     "erp_maduro": 0.0423,
+     "rating": "Baa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.07461342125065036,
+     "crp": 0.03251342125065036,
+     "erp_maduro": 0.0421,
+     "rating": "Baa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.07177470970872124,
+     "crp": 0.030574709708721233,
+     "erp_maduro": 0.0412,
+     "rating": "Ba1"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0441
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0422
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0387
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0364
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0375
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0378
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0371
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0339
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0343
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.033
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.033
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0339
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.036
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0335
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0305
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0316
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0319
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.035
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0365
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0349
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0328
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.043
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0408
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0385
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0371
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0398
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0422
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0429
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0426
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0429
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0422
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0442
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0487
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0444
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0346
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0354
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0289
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0261
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0246
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0162
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0129
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0122
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0096
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.008
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.007
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0088
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0091
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.0065
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0063
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.009
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.0108
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0108
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0114
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0132
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0193
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0205
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0197
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0107
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0134
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0142
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.0136
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0134
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.015
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.0198
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0216
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0267
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0342
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0376
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0384
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0421
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0428
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0442
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0437
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0417
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0418
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0439
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0429
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0404
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0427
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0414
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0444
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0522
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0559
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0556
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0555
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0533
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0576
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0586
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.067
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0717
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0752
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0704
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0694
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0733
+    }
+   ]
+  },
+  {
+   "codigo": "IE",
+   "nome": "Irlanda",
+   "nome_en": "Ireland",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.04941867963798863,
+     "crp": 0.007418679637988621,
+     "erp_maduro": 0.042,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.056452209790575886,
+     "crp": 0.008752209790575883,
+     "erp_maduro": 0.0477,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.050060069127288796,
+     "crp": 0.007760069127288798,
+     "erp_maduro": 0.0423,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.050967296704722824,
+     "crp": 0.008867296704722825,
+     "erp_maduro": 0.0421,
+     "rating": "Aa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.0485207051415248,
+     "crp": 0.007320705141524802,
+     "erp_maduro": 0.0412,
+     "rating": "Aa3"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.035525
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.035911
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0335
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.032549
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.031264
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03247
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.032411
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.031972
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.030339
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.030611
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.030132
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.028967
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.028707
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.02946
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.029448
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.029232
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.028502
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.028877
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.028981
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.030487
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.027164
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.02789
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.024906
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.026262
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.025888
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.025457
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.02637
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.028587
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.029287
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.029141
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.028878
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.02754
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.027804
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.02599
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.024648
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.03009
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.032719
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.03087
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.029644
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.02899
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.02778
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.027861
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.027713
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.028565
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.028568
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.026546
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.025862
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.025341
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.027093
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.02418
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.017127
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.017438
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.02129
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.016275
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.014021
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.009293
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.007751
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.003803
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.000998
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.001876
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.002224
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.000674
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.000788
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.000309
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.001787
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.002372
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.00082
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.000276
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.000551
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.002418
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.002903
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.00251
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.002224
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.001331
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.001219
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.000473
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.000835
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.001072
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.002012
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.000687
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.001312
+    },
+    {
+     "data": "2020-01",
+     "taxa": 4.1e-05
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.000373
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.000722
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.000161
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.000104
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.000505
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.001355
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.002664
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.004995
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.005596
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.006683
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.008436
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.009351
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.00909
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.009827
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.010082
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.009327
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.008618
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.008271
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.00924
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.009821
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.009435
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.010056
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.011328
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.009126
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0054
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0066
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.007
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0073
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0087
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.007
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0091
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0106
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0084
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0085
+    }
+   ]
+  },
+  {
+   "codigo": "IT",
+   "nome": "Itália",
+   "nome_en": "Italy",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.06556521767361093,
+     "crp": 0.02356521767361092,
+     "erp_maduro": 0.042,
+     "rating": "Baa2"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.07550113698182928,
+     "crp": 0.027801136981829278,
+     "erp_maduro": 0.0477,
+     "rating": "Baa2"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.06694963134550559,
+     "crp": 0.024649631345505598,
+     "erp_maduro": 0.0423,
+     "rating": "Baa2"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.07461342125065036,
+     "crp": 0.03251342125065036,
+     "erp_maduro": 0.0421,
+     "rating": "Baa3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.06804258551892428,
+     "crp": 0.026842585518924274,
+     "erp_maduro": 0.0412,
+     "rating": "Baa3"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0468
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.04362
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03986
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.03881
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.03734
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03839
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.03818
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.03733
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.03388
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.03492
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.03552
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.03459
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.03442
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.03559
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.03538
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.03537
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.03501
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.03629
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.03712
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03887
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.03575
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.03676
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.03321
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.03569
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.03501
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.03565
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.03682
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0383
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.03942
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.03844
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.03856
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.03696
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.03872
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.03811
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.03821
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.04428
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.04885
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.04513
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.04221
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.04157
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.04074
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.04313
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.04234
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0424
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0427
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.04243
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.04257
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.04243
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.04532
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.04138
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.03297
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.03359
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.03635
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0299
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.02436
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.01854
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.01794
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.01346
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.01047
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0101
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.00955
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.00777
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.00628
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.00748
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.00875
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.00984
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.00797
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.00704
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.00616
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.00578
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.00664
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.0077
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.00981
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.01032
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.01196
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.01455
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.01762
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.01799
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.01551
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.00955
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.01275
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0137
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.01266
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.01004
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.00902
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.01404
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.01654
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.02284
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.02644
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.02618
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0269
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.02812
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0277
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.02975
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0339
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.03469
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.02959
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.03161
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.02643
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.02744
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0218
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.01773
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.01965
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.02081
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.01984
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.01795
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.01789
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.02074
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.02109
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0211
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.02231
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.02053
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.02194
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.02257
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.02401
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.02352
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.01991
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.01886
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.01943
+    }
+   ]
+  },
+  {
+   "codigo": "LV",
+   "nome": "Letónia",
+   "nome_en": "Latvia",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.056837359275977245,
+     "crp": 0.014837359275977242,
+     "erp_maduro": 0.042,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06520441958115177,
+     "crp": 0.017504419581151766,
+     "erp_maduro": 0.0477,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.057820138254577595,
+     "crp": 0.015520138254577596,
+     "erp_maduro": 0.0423,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05983459340944565,
+     "crp": 0.01773459340944565,
+     "erp_maduro": 0.0421,
+     "rating": "A3"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.055841410283049606,
+     "crp": 0.014641410283049603,
+     "erp_maduro": 0.0412,
+     "rating": "A3"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0428
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0415
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0382
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0373
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.037
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0378
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.037
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0366
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0366
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0329
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0318
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0317
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0317
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.033
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0336
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0314
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0304
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0309
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.031
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0312
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0318
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0339
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0343
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0347
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.034
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0341
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0349
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0398
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0414
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0385
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0381
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0383
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0391
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0368
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.037
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.035
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0374
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0381
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0296
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0229
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0247
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0255
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0199
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0159
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.012
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0079
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0038
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.003
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0017
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0009
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0014
+    },
+    {
+     "data": "2021-05",
+     "taxa": -0.0006
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.0021
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.002
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.0025
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.0029
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.0029
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.0025
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.0023
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.002
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.0019
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.0017
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0001
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.003
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.0006
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.0004
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0011
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.001
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.0011
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.0007
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0033
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0051
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0058
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.007
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0081
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0095
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0105
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0101
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0094
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0095
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0106
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0093
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0086
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.008
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0083
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0075
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.006
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0071
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0072
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0085
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0098
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0085
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0088
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0092
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0094
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0099
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0089
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.009
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0056
+    }
+   ]
+  },
+  {
+   "codigo": "LT",
+   "nome": "Lituânia",
+   "nome_en": "Lithuania",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.052473430077160405,
+     "crp": 0.010473430077160405,
+     "erp_maduro": 0.042,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06005606088081301,
+     "crp": 0.012356060880813008,
+     "erp_maduro": 0.0477,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.05325539170911359,
+     "crp": 0.010955391709113598,
+     "erp_maduro": 0.0423,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05461853652431457,
+     "crp": 0.012518536524314576,
+     "erp_maduro": 0.0421,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.05153511314097619,
+     "crp": 0.01033511314097619,
+     "erp_maduro": 0.0412,
+     "rating": "A2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.0016
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.0017
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0031
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0031
+    }
+   ]
+  },
+  {
+   "codigo": "LU",
+   "nome": "Luxemburgo",
+   "nome_en": "Luxembourg",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.042,
+     "crp": 0,
+     "erp_maduro": 0.042,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.0477,
+     "crp": 0,
+     "erp_maduro": 0.0477,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.0423,
+     "crp": 0,
+     "erp_maduro": 0.0423,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.0421,
+     "crp": 0,
+     "erp_maduro": 0.0421,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.0412,
+     "crp": 0,
+     "erp_maduro": 0.0412,
+     "rating": "Aaa"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.03695
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.03697
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03401
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.03304
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.03188
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03267
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.03244
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.03119
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.02928
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.03051
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.03102
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.02949
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.02892
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.02925
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.02889
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.02915
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.02875
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.02882
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.02871
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.03042
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.02759
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.029
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.02643
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.02722
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.02652
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.02592
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.02661
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.02901
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.02936
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.02941
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.02904
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.02787
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.02815
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.02613
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.02533
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.03029
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.03318
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.03161
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.03084
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.03033
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.02946
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.02952
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.0296
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.02993
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.02889
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.027
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.02676
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.02701
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.02994
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.0255
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.01843
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.01853
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.02157
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.01659
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.01389
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.00548
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.00399
+    },
+    {
+     "data": "2022-01",
+     "taxa": -0.00039
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.00218
+    },
+    {
+     "data": "2021-11",
+     "taxa": -0.00211
+    },
+    {
+     "data": "2021-10",
+     "taxa": -0.00199
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.00372
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.00472
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.00401
+    },
+    {
+     "data": "2021-06",
+     "taxa": -0.00334
+    },
+    {
+     "data": "2021-05",
+     "taxa": -0.00314
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.00376
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.00401
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.00446
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.00535
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.00549
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.00536
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.00541
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.00497
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.00454
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.0043
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.00343
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.00322
+    },
+    {
+     "data": "2020-04",
+     "taxa": -0.00247
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.00361
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.00431
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.00252
+    },
+    {
+     "data": "2019-12",
+     "taxa": -0.00226
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.00274
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.00395
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.00497
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.00541
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.00276
+    },
+    {
+     "data": "2019-06",
+     "taxa": -0.00162
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0002
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.00109
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.00168
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.00261
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.00366
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.00424
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.00497
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0056
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.00509
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.00466
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0047
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.00537
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.00608
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0062
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.0068
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.0078
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.00625
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.00485
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.005
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.00554
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.00693
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.00519
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.00493
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.00599
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.00554
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.00431
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.00385
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.00277
+    }
+   ]
+  },
+  {
+   "codigo": "MT",
+   "nome": "Malta",
+   "nome_en": "Malta",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.052473430077160405,
+     "crp": 0.010473430077160405,
+     "erp_maduro": 0.042,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.06005606088081301,
+     "crp": 0.012356060880813008,
+     "erp_maduro": 0.0477,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.05325539170911359,
+     "crp": 0.010955391709113598,
+     "erp_maduro": 0.0423,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.05461853652431457,
+     "crp": 0.012518536524314576,
+     "erp_maduro": 0.0421,
+     "rating": "A2"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.05153511314097619,
+     "crp": 0.01033511314097619,
+     "erp_maduro": 0.0412,
+     "rating": "A2"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.0439
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.0419
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.039
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.0397
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.0388
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.0392
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0389
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.038
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.0357
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0367
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.0372
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.0345
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0354
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.035
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.0343
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.0337
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.0326
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.0335
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.0307
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.0325
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.0321
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.0324
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.035
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.0353
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.0347
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.034
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.0348
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.0338
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.0331
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0386
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.0418
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.0393
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.0379
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0378
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0368
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.0364
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.036
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.0358
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.0361
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.0355
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.0359
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.0344
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.038
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.033
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.0261
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.0261
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.0259
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.0198
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.0171
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.0126
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.0121
+    },
+    {
+     "data": "2022-01",
+     "taxa": 0.008
+    },
+    {
+     "data": "2021-12",
+     "taxa": 0.0059
+    },
+    {
+     "data": "2021-11",
+     "taxa": 0.0064
+    },
+    {
+     "data": "2021-10",
+     "taxa": 0.0067
+    },
+    {
+     "data": "2021-09",
+     "taxa": 0.0057
+    },
+    {
+     "data": "2021-08",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2021-07",
+     "taxa": 0.0049
+    },
+    {
+     "data": "2021-06",
+     "taxa": 0.005
+    },
+    {
+     "data": "2021-05",
+     "taxa": 0.0053
+    },
+    {
+     "data": "2021-04",
+     "taxa": 0.0044
+    },
+    {
+     "data": "2021-03",
+     "taxa": 0.004
+    },
+    {
+     "data": "2021-02",
+     "taxa": 0.00413
+    },
+    {
+     "data": "2021-01",
+     "taxa": 0.00315
+    },
+    {
+     "data": "2020-12",
+     "taxa": 0.0027
+    },
+    {
+     "data": "2020-11",
+     "taxa": 0.0037
+    },
+    {
+     "data": "2020-10",
+     "taxa": 0.00384
+    },
+    {
+     "data": "2020-09",
+     "taxa": 0.005055
+    },
+    {
+     "data": "2020-08",
+     "taxa": 0.005385
+    },
+    {
+     "data": "2020-07",
+     "taxa": 0.006447
+    },
+    {
+     "data": "2020-06",
+     "taxa": 0.007567
+    },
+    {
+     "data": "2020-05",
+     "taxa": 0.00697
+    },
+    {
+     "data": "2020-04",
+     "taxa": 0.005723
+    },
+    {
+     "data": "2020-03",
+     "taxa": 0.003998
+    },
+    {
+     "data": "2020-02",
+     "taxa": 0.0026
+    },
+    {
+     "data": "2020-01",
+     "taxa": 0.0038
+    },
+    {
+     "data": "2019-12",
+     "taxa": 0.00398
+    },
+    {
+     "data": "2019-11",
+     "taxa": 0.003719
+    },
+    {
+     "data": "2019-10",
+     "taxa": 0.002574
+    },
+    {
+     "data": "2019-09",
+     "taxa": 0.001913
+    },
+    {
+     "data": "2019-08",
+     "taxa": 0.00211
+    },
+    {
+     "data": "2019-07",
+     "taxa": 0.005185
+    },
+    {
+     "data": "2019-06",
+     "taxa": 0.00725
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.00952
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.00999
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.010294
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.01169
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.0125
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.013928
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.015409
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.0156
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.0152
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.0146
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.0134
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.0137
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.01317
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.01236
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.01231
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.01377
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.01288
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.01068
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.0113
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.0124
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.0126
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.0123
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.0136
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.01247
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.0137
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.0143
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.0155
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.01316
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.01169
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.0082
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.0084
+    }
+   ]
+  },
+  {
+   "codigo": "NL",
+   "nome": "Países Baixos",
+   "nome_en": "Netherlands",
+   "erp_versoes": [
+    {
+     "ficheiro": "ctrypremJuly26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+     "data_atualizacao": "2026-07-01",
+     "erp_total": 0.042,
+     "crp": 0,
+     "erp_maduro": 0.042,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremApr26.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremApr26.xlsx",
+     "data_atualizacao": "2026-04-01",
+     "erp_total": 0.0477,
+     "crp": 0,
+     "erp_maduro": 0.0477,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctryprem.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctryprem.xlsx",
+     "data_atualizacao": "2026-01-01",
+     "erp_total": 0.0423,
+     "crp": 0,
+     "erp_maduro": 0.0423,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly25.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly25.xlsx",
+     "data_atualizacao": "2025-07-01",
+     "erp_total": 0.0421,
+     "crp": 0,
+     "erp_maduro": 0.0421,
+     "rating": "Aaa"
+    },
+    {
+     "ficheiro": "ctrypremJuly24.xlsx",
+     "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly24.xlsx",
+     "data_atualizacao": "2024-07-01",
+     "erp_total": 0.0412,
+     "crp": 0,
+     "erp_maduro": 0.0412,
+     "rating": "Aaa"
+    }
+   ],
+   "rf_serie": [
+    {
+     "data": "2026-10",
+     "taxa": 0.03535
+    },
+    {
+     "data": "2026-09",
+     "taxa": 0.03564
+    },
+    {
+     "data": "2026-08",
+     "taxa": 0.03285
+    },
+    {
+     "data": "2026-07",
+     "taxa": 0.03195
+    },
+    {
+     "data": "2026-06",
+     "taxa": 0.03077
+    },
+    {
+     "data": "2026-05",
+     "taxa": 0.03165
+    },
+    {
+     "data": "2026-04",
+     "taxa": 0.0315
+    },
+    {
+     "data": "2026-03",
+     "taxa": 0.03027
+    },
+    {
+     "data": "2026-02",
+     "taxa": 0.02849
+    },
+    {
+     "data": "2026-01",
+     "taxa": 0.0294
+    },
+    {
+     "data": "2025-12",
+     "taxa": 0.02968
+    },
+    {
+     "data": "2025-11",
+     "taxa": 0.02831
+    },
+    {
+     "data": "2025-10",
+     "taxa": 0.02794
+    },
+    {
+     "data": "2025-09",
+     "taxa": 0.02883
+    },
+    {
+     "data": "2025-08",
+     "taxa": 0.0288
+    },
+    {
+     "data": "2025-07",
+     "taxa": 0.02844
+    },
+    {
+     "data": "2025-06",
+     "taxa": 0.02757
+    },
+    {
+     "data": "2025-05",
+     "taxa": 0.02796
+    },
+    {
+     "data": "2025-04",
+     "taxa": 0.02713
+    },
+    {
+     "data": "2025-03",
+     "taxa": 0.02936
+    },
+    {
+     "data": "2025-02",
+     "taxa": 0.02629
+    },
+    {
+     "data": "2025-01",
+     "taxa": 0.02732
+    },
+    {
+     "data": "2024-12",
+     "taxa": 0.02447
+    },
+    {
+     "data": "2024-11",
+     "taxa": 0.02567
+    },
+    {
+     "data": "2024-10",
+     "taxa": 0.02533
+    },
+    {
+     "data": "2024-09",
+     "taxa": 0.02469
+    },
+    {
+     "data": "2024-08",
+     "taxa": 0.02531
+    },
+    {
+     "data": "2024-07",
+     "taxa": 0.02765
+    },
+    {
+     "data": "2024-06",
+     "taxa": 0.02822
+    },
+    {
+     "data": "2024-05",
+     "taxa": 0.02829
+    },
+    {
+     "data": "2024-04",
+     "taxa": 0.02718
+    },
+    {
+     "data": "2024-03",
+     "taxa": 0.02616
+    },
+    {
+     "data": "2024-02",
+     "taxa": 0.02643
+    },
+    {
+     "data": "2024-01",
+     "taxa": 0.02506
+    },
+    {
+     "data": "2023-12",
+     "taxa": 0.02422
+    },
+    {
+     "data": "2023-11",
+     "taxa": 0.0295
+    },
+    {
+     "data": "2023-10",
+     "taxa": 0.03207
+    },
+    {
+     "data": "2023-09",
+     "taxa": 0.03036
+    },
+    {
+     "data": "2023-08",
+     "taxa": 0.02917
+    },
+    {
+     "data": "2023-07",
+     "taxa": 0.0284
+    },
+    {
+     "data": "2023-06",
+     "taxa": 0.0275
+    },
+    {
+     "data": "2023-05",
+     "taxa": 0.02728
+    },
+    {
+     "data": "2023-04",
+     "taxa": 0.02719
+    },
+    {
+     "data": "2023-03",
+     "taxa": 0.02758
+    },
+    {
+     "data": "2023-02",
+     "taxa": 0.02678
+    },
+    {
+     "data": "2023-01",
+     "taxa": 0.02499
+    },
+    {
+     "data": "2022-12",
+     "taxa": 0.02429
+    },
+    {
+     "data": "2022-11",
+     "taxa": 0.02351
+    },
+    {
+     "data": "2022-10",
+     "taxa": 0.0252
+    },
+    {
+     "data": "2022-09",
+     "taxa": 0.02142
+    },
+    {
+     "data": "2022-08",
+     "taxa": 0.01414
+    },
+    {
+     "data": "2022-07",
+     "taxa": 0.01467
+    },
+    {
+     "data": "2022-06",
+     "taxa": 0.01819
+    },
+    {
+     "data": "2022-05",
+     "taxa": 0.01054
+    },
+    {
+     "data": "2022-04",
+     "taxa": 0.00854
+    },
+    {
+     "data": "2022-03",
+     "taxa": 0.00343
+    },
+    {
+     "data": "2022-02",
+     "taxa": 0.00237
+    },
+    {
+     "data": "2022-01",
+     "taxa": -0.00098
+    },
+    {
+     "data": "2021-12",
+     "taxa": -0.00318
+    },
+    {
+     "data": "2021-11",
+     "taxa": -0.00268
+    },
+    {
+     "data": "2021-10",
+     "taxa": -0.00178
+    },
+    {
+     "data": "2021-09",
+     "taxa": -0.00339
+    },
+    {
+     "data": "2021-08",
+     "taxa": -0.0048
+    },
+    {
+     "data": "2021-07",
+     "taxa": -0.00381
+    },
+    {
+     "data": "2021-06",
+     "taxa": -0.00236
+    },
+    {
+     "data": "2021-05",
+     "taxa": -0.00186
+    },
+    {
+     "data": "2021-04",
+     "taxa": -0.00296
+    },
+    {
+     "data": "2021-03",
+     "taxa": -0.00331
+    },
+    {
+     "data": "2021-02",
+     "taxa": -0.00392
+    },
+    {
+     "data": "2021-01",
+     "taxa": -0.00532
+    },
+    {
+     "data": "2020-12",
+     "taxa": -0.00553
+    },
+    {
+     "data": "2020-11",
+     "taxa": -0.00543
+    },
+    {
+     "data": "2020-10",
+     "taxa": -0.00528
+    },
+    {
+     "data": "2020-09",
+     "taxa": -0.00441
+    },
+    {
+     "data": "2020-08",
+     "taxa": -0.00412
+    },
+    {
+     "data": "2020-07",
+     "taxa": -0.00391
+    },
+    {
+     "data": "2020-06",
+     "taxa": -0.00293
+    },
+    {
+     "data": "2020-05",
+     "taxa": -0.00312
+    },
+    {
+     "data": "2020-04",
+     "taxa": -0.00218
+    },
+    {
+     "data": "2020-03",
+     "taxa": -0.00326
+    },
+    {
+     "data": "2020-02",
+     "taxa": -0.00335
+    },
+    {
+     "data": "2020-01",
+     "taxa": -0.0017
+    },
+    {
+     "data": "2019-12",
+     "taxa": -0.00135
+    },
+    {
+     "data": "2019-11",
+     "taxa": -0.00192
+    },
+    {
+     "data": "2019-10",
+     "taxa": -0.00314
+    },
+    {
+     "data": "2019-09",
+     "taxa": -0.00427
+    },
+    {
+     "data": "2019-08",
+     "taxa": -0.00499
+    },
+    {
+     "data": "2019-07",
+     "taxa": -0.00206
+    },
+    {
+     "data": "2019-06",
+     "taxa": -0.00092
+    },
+    {
+     "data": "2019-05",
+     "taxa": 0.0011
+    },
+    {
+     "data": "2019-04",
+     "taxa": 0.00195
+    },
+    {
+     "data": "2019-03",
+     "taxa": 0.0015
+    },
+    {
+     "data": "2019-02",
+     "taxa": 0.00236
+    },
+    {
+     "data": "2019-01",
+     "taxa": 0.00332
+    },
+    {
+     "data": "2018-12",
+     "taxa": 0.00401
+    },
+    {
+     "data": "2018-11",
+     "taxa": 0.00518
+    },
+    {
+     "data": "2018-10",
+     "taxa": 0.00582
+    },
+    {
+     "data": "2018-09",
+     "taxa": 0.00551
+    },
+    {
+     "data": "2018-08",
+     "taxa": 0.00473
+    },
+    {
+     "data": "2018-07",
+     "taxa": 0.00474
+    },
+    {
+     "data": "2018-06",
+     "taxa": 0.00565
+    },
+    {
+     "data": "2018-05",
+     "taxa": 0.00671
+    },
+    {
+     "data": "2018-04",
+     "taxa": 0.0069
+    },
+    {
+     "data": "2018-03",
+     "taxa": 0.00626
+    },
+    {
+     "data": "2018-02",
+     "taxa": 0.00761
+    },
+    {
+     "data": "2018-01",
+     "taxa": 0.00611
+    },
+    {
+     "data": "2017-12",
+     "taxa": 0.00452
+    },
+    {
+     "data": "2017-11",
+     "taxa": 0.00468
+    },
+    {
+     "data": "2017-10",
+     "taxa": 0.00541
+    },
+    {
+     "data": "2017-09",
+     "taxa": 0.00532
+    },
+    {
+     "data": "2017-08",
+     "taxa": 0.00542
+    },
+    {
+     "data": "2017-07",
+     "taxa": 0.00688
+    },
+    {
+     "data": "2017-06",
+     "taxa": 0.00503
+    },
+    {
+     "data": "2017-05",
+     "taxa": 0.00589
+    },
+    {
+     "data": "2017-04",
+     "taxa": 0.00498
+    },
+    {
+     "data": "2017-03",
+     "taxa": 0.00485
+    },
+    {
+     "data": "2017-02",
+     "taxa": 0.00486
+    },
+    {
+     "data": "2017-01",
+     "taxa": 0.00481
+    },
+    {
+     "data": "2016-12",
+     "taxa": 0.00436
+    },
+    {
+     "data": "2016-11",
+     "taxa": 0.00385
+    }
+   ]
+  }
+ ]
 }

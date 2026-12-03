@@ -7,7 +7,8 @@ Calcula o **Ke (CAPM)** e o **WACC**, com análise de sensibilidade, usando:
 | Dado | Fonte | Como é atualizado |
 |---|---|---|
 | Rf: OT Portugal 10 anos (média de N meses) | Banco de Portugal, BPstat, série 12099464 | **Em direto** no browser, sempre que a página abre. Se falhar, usa o `dados.json` |
-| ERP de Portugal (várias versões) | Damodaran, `ctryprem*.xlsx` | `dados.json`, atualizado todas as semanas pelo GitHub Actions |
+| Rf de outros países da área do euro (Espanha, Alemanha, …) | BCE, ECB Data Portal, série `IRS.M.<país>.L.L40.CI.0000.EUR.N.Z` (taxa de juro de longo prazo, 10 anos) | **Em direto** no browser quando se escolhe o país. Se falhar, usa o `dados.json` |
+| ERP por país (21 países da área do euro, várias versões) | Damodaran, `ctryprem*.xlsx` | `dados.json`, atualizado todas as semanas pelo GitHub Actions |
 | βu por setor (Europa Ocidental) | Damodaran, `betaEurope.xls` | `dados.json`, atualizado todas as semanas pelo GitHub Actions |
 
 Os ficheiros do Damodaran não podem ser lidos diretamente pelo browser (o site não permite CORS), por isso
@@ -18,7 +19,7 @@ um script Python descarrega-os e grava o resultado em `dados.json`.
 ```
 index.html                         app (HTML + JS, sem dependências externas)
 dados.json                         dados gerados pelo script
-scripts/atualizar_dados.py         descarrega BPstat + Damodaran e gera dados.json
+scripts/atualizar_dados.py         descarrega BPstat + BCE + Damodaran e gera dados.json
 requirements.txt                   xlrd, openpyxl
 .github/workflows/atualizar-dados.yml   corre o script todas as segundas-feiras e grava o dados.json
 ```

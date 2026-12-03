@@ -3,14 +3,16 @@ Atualiza o ficheiro dados.json usado pela app WACC.
 
 Fontes:
   - Banco de Portugal (BPstat): taxa das OT a 10 anos, mensal (série 12099464)
+  - BCE (ECB Data Portal, IRS): taxa de juro de longo prazo (10 anos) dos países da área do euro
   - Aswath Damodaran (NYU Stern):
       * betaEurope.xls  -> beta desalavancado por setor (Europa Ocidental)
-      * ctryprem*.xlsx  -> prémio de risco de mercado (ERP) de Portugal, todas as versões encontradas
+      * ctryprem*.xlsx  -> prémio de risco de mercado (ERP) por país, todas as versões encontradas
 
 Corre localmente (python scripts/atualizar_dados.py) ou pelo GitHub Actions.
 Dependências: xlrd, openpyxl
 """
 
+import csv
 import datetime as dt
 import io
 import json
@@ -28,6 +30,34 @@ BASE_DAMODARAN = "https://pages.stern.nyu.edu/~adamodar/pc/datasets/"
 URL_BPSTAT = ("https://bpstat.bportugal.pt/data/v1/domains/26/datasets/"
               "690b7b36fd36c0dbe249c48cbbc39524/?lang=PT&series_ids=12099464")
 PAIS = "Portugal"
+URL_BCE = ("https://data-api.ecb.europa.eu/service/data/IRS/M.{cod}.L.L40.CI.0000.EUR.N.Z"
+           "?format=csvdata&startPeriod={inicio}")
+MESES_RF_BCE = 120  # meses guardados por país (reserva para quando a app não chega ao BCE)
+
+# Países da área do euro: código ISO (BCE), nome em português, nome no ficheiro do Damodaran
+PAISES = [
+    ("PT", "Portugal", "Portugal"),
+    ("ES", "Espanha", "Spain"),
+    ("DE", "Alemanha", "Germany"),
+    ("AT", "Áustria", "Austria"),
+    ("BE", "Bélgica", "Belgium"),
+    ("BG", "Bulgária", "Bulgaria"),
+    ("CY", "Chipre", "Cyprus"),
+    ("HR", "Croácia", "Croatia"),
+    ("SK", "Eslováquia", "Slovakia"),
+    ("SI", "Eslovénia", "Slovenia"),
+    ("EE", "Estónia", "Estonia"),
+    ("FI", "Finlândia", "Finland"),
+    ("FR", "França", "France"),
+    ("GR", "Grécia", "Greece"),
+    ("IE", "Irlanda", "Ireland"),
+    ("IT", "Itália", "Italy"),
+    ("LV", "Letónia", "Latvia"),
+    ("LT", "Lituânia", "Lithuania"),
+    ("LU", "Luxemburgo", "Luxembourg"),
+    ("MT", "Malta", "Malta"),
+    ("NL", "Países Baixos", "Netherlands"),
+]
 
 # Tradução fixa dos setores (evita as traduções automáticas estranhas do Excel)
 SETORES_PT = {
@@ -211,10 +241,11 @@ def candidatos_erp(hoje):
     return out
 
 
-def ler_erp_ficheiro(nome, raw):
+def ler_erp_ficheiro(nome, raw, paises_en):
+    """Devolve {nome_en: versão} para os países pedidos que existam no ficheiro."""
     wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
     ws = wb["ERPs by country"]
-    data_upd, cab, linha = None, None, None
+    data_upd, cab, linhas = None, None, {}
     mature = None
     for row in ws.iter_rows(values_only=True):
         if not row:
@@ -224,41 +255,29 @@ def ler_erp_ficheiro(nome, raw):
             data_upd = excel_data(row[1])
         elif isinstance(a, str) and "mature equity market" in a.lower():
             mature = next((v for v in row[1:] if isinstance(v, (int, float))), None)
-        elif a == "Country":
+        elif a == "Country" and cab is None:
             cab = [str(c).strip() if c is not None else "" for c in row]
-        elif cab and a == PAIS:
-            linha = row
-            break
-    if not (cab and linha):
-        return None
-    g = lambda col: linha[cab.index(col)] if col in cab else None
-    return {
-        "ficheiro": nome,
-        "url": BASE_DAMODARAN + nome,
-        "data_atualizacao": data_upd.isoformat() if isinstance(data_upd, dt.date) else None,
-        "erp_total": g("Total Equity Risk Premium"),
-        "crp": g("Country Risk Premium"),
-        "erp_maduro": mature,
-        "rating": g("Moody's rating"),
-    }
+        elif cab and isinstance(a, str) and a.strip() in paises_en and a.strip() not in linhas:
+            linhas[a.strip()] = row
+    if not cab:
+        return {}
+    out = {}
+    for pais, linha in linhas.items():
+        g = lambda col: linha[cab.index(col)] if col in cab else None
+        out[pais] = {
+            "ficheiro": nome,
+            "url": BASE_DAMODARAN + nome,
+            "data_atualizacao": data_upd.isoformat() if isinstance(data_upd, dt.date) else None,
+            "erp_total": g("Total Equity Risk Premium"),
+            "crp": g("Country Risk Premium"),
+            "erp_maduro": mature,
+            "rating": g("Moody's rating"),
+        }
+    return out
 
 
-def ler_erps():
-    versoes = []
-    for nome in candidatos_erp(dt.date.today()):
-        raw = descarregar(BASE_DAMODARAN + nome, obrigatorio=False)
-        if not raw or raw[:2] != b"PK":
-            continue
-        try:
-            v = ler_erp_ficheiro(nome, raw)
-        except Exception as e:
-            print(f"  aviso: não consegui ler {nome}: {e}", file=sys.stderr)
-            continue
-        if v and isinstance(v["erp_total"], (int, float)):
-            versoes.append(v)
-            print(f"  ERP {nome}: {v['erp_total']:.4%} (atualizado {v['data_atualizacao']})")
-    if not versoes:
-        raise RuntimeError("Nenhum ficheiro de ERP encontrado no site do Damodaran.")
+def ordenar_versoes(versoes):
+    versoes = [v for v in versoes if isinstance(v["erp_total"], (int, float))]
     # mais recente primeiro; em caso de empate na data, o de nome com mês (versão intercalar) primeiro
     versoes.sort(key=lambda v: (v["data_atualizacao"] or "", v["ficheiro"] != "ctryprem.xlsx"), reverse=True)
     # remover duplicados (mesma data e mesmo valor)
@@ -268,7 +287,52 @@ def ler_erps():
         if k not in chaves:
             chaves.add(k)
             unicos.append(v)
-    return {"pais": PAIS, "versoes": unicos}
+    return unicos
+
+
+def ler_erps():
+    """Devolve {nome_en: [versões]} para todos os países de PAISES."""
+    paises_en = {en for _, _, en in PAISES}
+    por_pais = {en: [] for en in paises_en}
+    for nome in candidatos_erp(dt.date.today()):
+        raw = descarregar(BASE_DAMODARAN + nome, obrigatorio=False)
+        if not raw or raw[:2] != b"PK":
+            continue
+        try:
+            lidos = ler_erp_ficheiro(nome, raw, paises_en)
+        except Exception as e:
+            print(f"  aviso: não consegui ler {nome}: {e}", file=sys.stderr)
+            continue
+        for en, v in lidos.items():
+            por_pais[en].append(v)
+        if PAIS in lidos:
+            v = lidos[PAIS]
+            print(f"  ERP {nome}: {len(lidos)} países; Portugal {v['erp_total']:.4%} (atualizado {v['data_atualizacao']})")
+    por_pais = {en: ordenar_versoes(vs) for en, vs in por_pais.items()}
+    if not por_pais.get(PAIS):
+        raise RuntimeError("Nenhum ficheiro de ERP encontrado no site do Damodaran.")
+    return por_pais
+
+
+def ler_rf_bce(codigos):
+    """Taxa de juro de longo prazo (10 anos) do BCE, mensal, mais recente primeiro.
+    Um só pedido para todos os países (pedidos seguidos são recusados pelo BCE)."""
+    hoje = dt.date.today()
+    inicio = f"{hoje.year - MESES_RF_BCE // 12 - 1}-01"
+    txt = descarregar(URL_BCE.format(cod="+".join(codigos), inicio=inicio)).decode("utf-8")
+    linhas = list(csv.reader(io.StringIO(txt)))
+    cab = linhas[0]
+    i_pais, i_per, i_val = cab.index("REF_AREA"), cab.index("TIME_PERIOD"), cab.index("OBS_VALUE")
+    series = {}
+    for c in linhas[1:]:
+        try:
+            series.setdefault(c[i_pais], []).append({"data": c[i_per], "taxa": round(float(c[i_val]) / 100, 6)})
+        except (ValueError, IndexError):
+            continue
+    for k in series:
+        series[k].sort(key=lambda x: x["data"], reverse=True)
+        series[k] = series[k][:MESES_RF_BCE]
+    return series
 
 
 # ------------------------------------------------------------------ OT 10 anos
@@ -291,13 +355,31 @@ def main():
     betas = ler_betas()
     print(f"  {len(betas['setores'])} setores, opções {betas['opcoes']}")
     print("A ler ERP (Damodaran)...")
-    erp = ler_erps()
+    erps = ler_erps()
+    print("A ler taxas a 10 anos dos países da área do euro (BCE)...")
+    rf_bce = ler_rf_bce([c for c, _, _ in PAISES if c != "PT"])
+    paises = []
+    for cod, pt, en in PAISES:
+        if not erps.get(en):
+            print(f"  aviso: sem ERP para {en}; país ignorado", file=sys.stderr)
+            continue
+        item = {"codigo": cod, "nome": pt, "nome_en": en, "erp_versoes": erps[en]}
+        if cod != "PT":  # Portugal usa a série do Banco de Portugal (ot10)
+            serie = rf_bce.get(cod)
+            if not serie:
+                print(f"  aviso: sem taxa do BCE para {cod}; país ignorado", file=sys.stderr)
+                continue
+            item["rf_serie"] = serie
+        paises.append(item)
+    print(f"  {len(paises)} países: {', '.join(p['codigo'] for p in paises)}")
 
     dados = {
         "gerado_em": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "ot10": ot,
-        "erp": erp,
+        # "erp" (só Portugal) mantém-se por compatibilidade com o Excel (Power Query)
+        "erp": {"pais": PAIS, "versoes": erps[PAIS]},
         "betas": betas,
+        "paises": paises,
     }
     DESTINO.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Gravado {DESTINO}")
